@@ -1,0 +1,2394 @@
+[
+  {
+    "code": "JKT002",
+    "name": "Áo Khoác Gió TORANO Basic",
+    "category": "ao-khoac",
+    "original_price": 850000,
+    "sale_price": 650000,
+    "material": "Polyester",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác gió nhẹ, chống gió tốt.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác gió TORANO Basic là sản phẩm thời trang cao cấp từ thương hiệu TORANO, được thiết kế dành cho phong cách năng động, trẻ trung.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu Polyester cao cấp, thoáng mát</li><li>Chống gió, nhẹ, dễ mặc</li><li>Form slimfit ôm nhẹ tôn dáng</li><li>Dễ phối đồ với nhiều trang phục</li><li>Phù hợp đi chơi và hoạt động hàng ngày</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/30_fe3e11e80d3b4acc89a2bba8cdd8c9d6_master.png",
+      "https://cdn.hstatic.net/products/200000690725/gwcw203-gwbw203-7_54958823570_o_06be10c22fa0475cb745220ca221759f_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcw203-gwbw203-3_54958521746_o_37a25e9240f04ea8b08e42483448ad68_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcw203-gwbw203-5_54958823590_o_c14069c8d83f4516b4c55a2f6379c02e_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xám",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK02-GR-S",
+        "stock": 4
+      },
+      {
+        "color": "Xám",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK02-GR-M",
+        "stock": 4
+      },
+      {
+        "color": "Xám",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK02-GR-L",
+        "stock": 3
+      },
+      {
+        "color": "Xám",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK02-GR-XL",
+        "stock": 3
+      },
+      {
+        "color": "Đen",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK02-BL-S",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK02-BL-M",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK02-BL-L",
+        "stock": 3
+      },
+      {
+        "color": "Đen",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK02-BL-XL",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK02-NV-S",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK02-NV-M",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK02-NV-L",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK02-NV-XL",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "code": "JKT003",
+    "name": "Áo Khoác Bomber TORANO",
+    "category": "ao-khoac",
+    "original_price": 990000,
+    "sale_price": 790000,
+    "material": "Nylon",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác bomber trẻ trung.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác bomber TORANO là sản phẩm thời trang cao cấp từ thương hiệu TORANO, mang phong cách cá tính và hiện đại.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu Nylon bền đẹp</li><li>Thiết kế bomber trẻ trung</li><li>Form slimfit gọn gàng</li><li>Dễ phối với quần jeans, kaki</li><li>Phù hợp đi chơi, dạo phố</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/_o_web_82d8a02619e74eafb3ae181be9f67a2e_master.png",
+      "https://product.hstatic.net/200000690725/product/fwcw005-17_54025314180_o_eb97cf3f1d7144b7bc9ba1fea3b8069a_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xanh olive",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK03-OL-S",
+        "stock": 4
+      },
+      {
+        "color": "Xanh olive",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK03-OL-M",
+        "stock": 4
+      },
+      {
+        "color": "Xanh olive",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK03-OL-L",
+        "stock": 4
+      },
+      {
+        "color": "Xanh olive",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK03-OL-XL",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK03-BL-S",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK03-BL-M",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK03-BL-L",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK03-BL-XL",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "JK03-BL-XXL",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "code": "JKT004",
+    "name": "Áo Khoác Dạ TORANO",
+    "category": "ao-khoac",
+    "original_price": 1290000,
+    "sale_price": 990000,
+    "material": "Dạ",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác dạ giữ ấm tốt.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác dạ TORANO là sản phẩm cao cấp mang phong cách lịch lãm và sang trọng.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu dạ dày dặn, giữ ấm tốt</li><li>Thiết kế thanh lịch</li><li>Form đứng chuẩn dáng</li><li>Dễ phối đồ công sở</li><li>Thích hợp mùa lạnh</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/gwct891-5_54975114514_o_3d3cc1a692ba45d0935c734ea1fcbf15_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwct891-8_54973969082_o_0931f0aef1be438ca967ae617034252f_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwct891-6_54973969112_o_18c0109b8a254d55a275f36c1fbf78a0_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwct891-7_54975157360_o_b8a502f45e87441d85fd720e4710f4e3_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Be",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK04-BE-S",
+        "stock": 2
+      },
+      {
+        "color": "Be",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK04-BE-M",
+        "stock": 3
+      },
+      {
+        "color": "Be",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK04-BE-L",
+        "stock": 3
+      },
+      {
+        "color": "Be",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK04-BE-XL",
+        "stock": 2
+      },
+      {
+        "color": "Xám than",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK04-CH-S",
+        "stock": 2
+      },
+      {
+        "color": "Xám than",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK04-CH-M",
+        "stock": 3
+      },
+      {
+        "color": "Xám than",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK04-CH-L",
+        "stock": 3
+      },
+      {
+        "color": "Xám than",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK04-CH-XL",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "code": "JKT005",
+    "name": "Áo Khoác Nỉ Có Mũ TORANO",
+    "category": "ao-khoac",
+    "original_price": 790000,
+    "sale_price": 590000,
+    "material": "Nỉ",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác nỉ có mũ tiện lợi.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác nỉ có mũ TORANO mang phong cách trẻ trung, thoải mái.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu nỉ mềm mại</li><li>Có mũ tiện lợi</li><li>Form regular dễ mặc</li><li>Dễ phối đồ thể thao</li><li>Phù hợp mặc hàng ngày</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/_o_web_cce031ba648a4005b1f91dd0d1332c35_master.png",
+      "https://cdn.hstatic.net/products/200000690725/gwcs823-2_54898229134_o_b2c83819f073493f8198b473c77e028e_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcs823-1_54897986611_o_19c9abedbde348f793f224d904716d52_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcs823--3_54897117062_o_3a72d9b0b8b3404794b20b97b82471dc_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcs823--6_54898290510_o_26aaa788ddbc4f4a97513cf561afd2f2_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xám nhạt",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK05-LG-S",
+        "stock": 4
+      },
+      {
+        "color": "Xám nhạt",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK05-LG-M",
+        "stock": 4
+      },
+      {
+        "color": "Xám nhạt",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK05-LG-L",
+        "stock": 4
+      },
+      {
+        "color": "Xám nhạt",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK05-LG-XL",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK05-BL-S",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK05-BL-M",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK05-BL-L",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK05-BL-XL",
+        "stock": 4
+      },
+      {
+        "color": "Xanh dương",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK05-BU-M",
+        "stock": 4
+      },
+      {
+        "color": "Xanh dương",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK05-BU-L",
+        "stock": 5
+      },
+      {
+        "color": "Xanh dương",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK05-BU-XL",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "code": "JKT006",
+    "name": "Áo Khoác Jean TORANO",
+    "category": "ao-khoac",
+    "original_price": 950000,
+    "sale_price": 750000,
+    "material": "Denim",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác jean cá tính.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác jean TORANO là sản phẩm thời trang năng động, cá tính.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu denim bền đẹp</li><li>Thiết kế trẻ trung</li><li>Form regular thoải mái</li><li>Dễ phối đồ streetwear</li><li>Phù hợp đi chơi</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/_o_web_8e12f9bd624747228059a1b435f3c1b1_master.png",
+      "https://cdn.hstatic.net/products/200000690725/_o_web__1__e9b6904c88824bf8bd63760e5d181843_master.png",
+      "https://cdn.hstatic.net/products/200000690725/img_6565_54907187010_o_2db4ceac854340bbb7bc6c875e04fa95_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_6570_54906872876_o_1c257e2455f348cbbc15a5a22bfb4cd7_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xanh denim",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK06-BD-S",
+        "stock": 3
+      },
+      {
+        "color": "Xanh denim",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK06-BD-M",
+        "stock": 3
+      },
+      {
+        "color": "Xanh denim",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK06-BD-L",
+        "stock": 3
+      },
+      {
+        "color": "Xanh denim",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK06-BD-XL",
+        "stock": 3
+      },
+      {
+        "color": "Xanh denim",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "JK06-BD-XXL",
+        "stock": 3
+      },
+      {
+        "color": "Đen denim",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK06-AD-S",
+        "stock": 3
+      },
+      {
+        "color": "Đen denim",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK06-AD-M",
+        "stock": 3
+      },
+      {
+        "color": "Đen denim",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK06-AD-L",
+        "stock": 3
+      },
+      {
+        "color": "Đen denim",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK06-AD-XL",
+        "stock": 3
+      },
+      {
+        "color": "Đen denim",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "JK06-AD-XXL",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "code": "JKT007",
+    "name": "Áo Khoác Parka TORANO",
+    "category": "ao-khoac",
+    "original_price": 1490000,
+    "sale_price": 1190000,
+    "material": "Polyester",
+    "fit_type": "Oversize",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác parka dài.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác parka TORANO mang phong cách hiện đại, giữ ấm tốt.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu Polyester cao cấp</li><li>Thiết kế dáng dài</li><li>Form oversize thời trang</li><li>Chống gió tốt</li><li>Phù hợp mùa lạnh</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/_o_web_742ec1f1b7ae413f80140b65cc2feae7_master.png",
+      "https://cdn.hstatic.net/products/200000690725/54931267895_9c8c0c7078_k_1b22474512a045a7b42b6c74ddbd598b_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcs821-gwbs821--7_54900898778_o_1445d7b358fc42068b76a9d7df98f1ba_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcs821-gwbs821--12_54900914144_o_a08bf23fa8644a19bd7825c2f007dad7_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcs821-gwbs821--13_54900898993_o_062071a2c79940fabdd754a2a93bcc26_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Khaki",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK07-KH-S",
+        "stock": 2
+      },
+      {
+        "color": "Khaki",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK07-KH-M",
+        "stock": 2
+      },
+      {
+        "color": "Khaki",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK07-KH-L",
+        "stock": 2
+      },
+      {
+        "color": "Khaki",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK07-KH-XL",
+        "stock": 2
+      },
+      {
+        "color": "Xanh lá đậm",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK07-DG-S",
+        "stock": 2
+      },
+      {
+        "color": "Xanh lá đậm",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK07-DG-M",
+        "stock": 2
+      },
+      {
+        "color": "Xanh lá đậm",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK07-DG-L",
+        "stock": 2
+      },
+      {
+        "color": "Xanh lá đậm",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK07-DG-XL",
+        "stock": 2
+      },
+      {
+        "color": "Xanh lá đậm",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "JK07-DG-XXL",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "code": "JKT008",
+    "name": "Áo Khoác Dù TORANO",
+    "category": "ao-khoac",
+    "original_price": 720000,
+    "sale_price": 520000,
+    "material": "Dù",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác dù chống nước.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác dù TORANO là sản phẩm tiện lợi cho thời tiết thất thường.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu dù nhẹ</li><li>Chống nước nhẹ</li><li>Form dễ mặc</li><li>Gọn nhẹ, tiện mang theo</li><li>Phù hợp đi mưa nhẹ</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/_o_web__1__6b24a02277304b6aa1e230dede7b4296_master.png",
+      "https://cdn.hstatic.net/products/200000690725/gwcv502-2_54948032832_o_9491cbb3db094df2b0b95098ad8404eb_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcv502-16_54949174594_o_67c9bd0bef39499e8b4a7b545a169e6a_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gwcv502-17_54949174579_o_6acc9b91b5b7499f88335e862e73b4ec_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Trắng",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK08-WH-S",
+        "stock": 5
+      },
+      {
+        "color": "Trắng",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK08-WH-M",
+        "stock": 5
+      },
+      {
+        "color": "Trắng",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK08-WH-L",
+        "stock": 4
+      },
+      {
+        "color": "Trắng",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK08-WH-XL",
+        "stock": 4
+      },
+      {
+        "color": "Vàng",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK08-YE-S",
+        "stock": 4
+      },
+      {
+        "color": "Vàng",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK08-YE-M",
+        "stock": 4
+      },
+      {
+        "color": "Vàng",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK08-YE-L",
+        "stock": 4
+      },
+      {
+        "color": "Vàng",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK08-YE-XL",
+        "stock": 4
+      },
+      {
+        "color": "Cam",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK08-OR-S",
+        "stock": 4
+      },
+      {
+        "color": "Cam",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK08-OR-M",
+        "stock": 4
+      },
+      {
+        "color": "Cam",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK08-OR-L",
+        "stock": 4
+      },
+      {
+        "color": "Cam",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK08-OR-XL",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "code": "JKT009",
+    "name": "Áo Khoác Lông TORANO",
+    "category": "ao-khoac",
+    "original_price": 1590000,
+    "sale_price": 1290000,
+    "material": "Lông nhân tạo",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác lông sang trọng.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác lông TORANO mang phong cách sang trọng, giữ ấm cao.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Lông nhân tạo cao cấp</li><li>Giữ ấm hiệu quả</li><li>Thiết kế sang trọng</li><li>Dễ phối đồ mùa đông</li><li>Phù hợp đi chơi, sự kiện</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/_o_web_8e12f9bd624747228059a1b435f3c1b1_master.png",
+      "https://cdn.hstatic.net/products/200000690725/_o_web__1__e9b6904c88824bf8bd63760e5d181843_master.png",
+      "https://cdn.hstatic.net/products/200000690725/img_6565_54907187010_o_2db4ceac854340bbb7bc6c875e04fa95_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Kem",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK09-CR-S",
+        "stock": 2
+      },
+      {
+        "color": "Kem",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK09-CR-M",
+        "stock": 2
+      },
+      {
+        "color": "Kem",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK09-CR-L",
+        "stock": 2
+      },
+      {
+        "color": "Kem",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK09-CR-XL",
+        "stock": 2
+      },
+      {
+        "color": "Nâu",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK09-BR-S",
+        "stock": 2
+      },
+      {
+        "color": "Nâu",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK09-BR-M",
+        "stock": 2
+      },
+      {
+        "color": "Nâu",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK09-BR-L",
+        "stock": 2
+      },
+      {
+        "color": "Nâu",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK09-BR-XL",
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "code": "JKT010",
+    "name": "Áo Khoác Thể Thao TORANO",
+    "category": "ao-khoac",
+    "original_price": 690000,
+    "sale_price": 490000,
+    "material": "Polyester",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác thể thao năng động.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác thể thao TORANO được thiết kế cho hoạt động năng động.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu thoáng mát</li><li>Nhẹ, dễ vận động</li><li>Form regular thoải mái</li><li>Phù hợp thể thao</li><li>Mặc hàng ngày</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/_o_web_fd9680326d1d47e5b772a6defbd19237_master.png",
+      "https://cdn.hstatic.net/products/200000690725/_dsc6166_54963043793_o_8a84688be40d4ecfa98c6cdc763a1111_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/_dsc6164_54963043803_o_403d5a2529cd4ad2929bb1c07f5aa9e9_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/_dsc6163_54963116704_o_2b9ec954f5524910b738097a3ddc3108_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Đỏ",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK10-RE-S",
+        "stock": 5
+      },
+      {
+        "color": "Đỏ",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK10-RE-M",
+        "stock": 5
+      },
+      {
+        "color": "Đỏ",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK10-RE-L",
+        "stock": 5
+      },
+      {
+        "color": "Đỏ",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK10-RE-XL",
+        "stock": 5
+      },
+      {
+        "color": "Đỏ",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "JK10-RE-2X",
+        "stock": 5
+      },
+      {
+        "color": "Đỏ",
+        "size": "3XL",
+        "size_order": 6,
+        "sku": "JK10-RE-3X",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK10-BL-S",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK10-BL-M",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK10-BL-L",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK10-BL-XL",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "JK10-BL-2X",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "3XL",
+        "size_order": 6,
+        "sku": "JK10-BL-3X",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "code": "JKT011",
+    "name": "Áo Khoác Dáng Dài TORANO",
+    "category": "ao-khoac",
+    "original_price": 1390000,
+    "sale_price": 1090000,
+    "material": "Polyester",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Áo khoác dáng dài phong cách hiện đại.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo khoác dáng dài TORANO là sản phẩm thời trang cao cấp từ thương hiệu TORANO, được thiết kế dành cho những ai yêu thích phong cách lịch lãm và hiện đại.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu Polyester cao cấp, giữ form tốt</li><li>Thiết kế dáng dài thời trang</li><li>Form regular thoải mái, dễ mặc</li><li>Dễ phối với quần kaki, quần âu</li><li>Phù hợp đi làm và đi chơi</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/_o_web__1__80f17c47b88741a5934c9cf35d6b35e7_master.png",
+      "https://cdn.hstatic.net/products/200000690725/gwcl902-12_54913523559_o_e03af85e9c5549e991a8b2fea81ba4bd_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Nâu lạc đà",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK11-CA-S",
+        "stock": 2
+      },
+      {
+        "color": "Nâu lạc đà",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK11-CA-M",
+        "stock": 2
+      },
+      {
+        "color": "Nâu lạc đà",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK11-CA-L",
+        "stock": 2
+      },
+      {
+        "color": "Nâu lạc đà",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK11-CA-XL",
+        "stock": 2
+      },
+      {
+        "color": "Xanh navy",
+        "size": "S",
+        "size_order": 1,
+        "sku": "JK11-NV-S",
+        "stock": 2
+      },
+      {
+        "color": "Xanh navy",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK11-NV-M",
+        "stock": 2
+      },
+      {
+        "color": "Xanh navy",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK11-NV-L",
+        "stock": 2
+      },
+      {
+        "color": "Xanh navy",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK11-NV-XL",
+        "stock": 2
+      },
+      {
+        "color": "Xám",
+        "size": "M",
+        "size_order": 2,
+        "sku": "JK11-GR-M",
+        "stock": 2
+      },
+      {
+        "color": "Xám",
+        "size": "L",
+        "size_order": 3,
+        "sku": "JK11-GR-L",
+        "stock": 2
+      },
+      {
+        "color": "Xám",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "JK11-GR-XL",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "code": "NIS001",
+    "name": "Áo Nỉ TORANO Basic",
+    "category": "ao-quan-ni",
+    "original_price": 550000,
+    "sale_price": 390000,
+    "material": "Nỉ",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Áo nỉ basic dễ mặc.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo nỉ TORANO Basic là sản phẩm thời trang cao cấp từ thương hiệu TORANO, mang phong cách trẻ trung và thoải mái.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu nỉ cao cấp, mềm mại, giữ ấm tốt</li><li>Thiết kế tối giản, dễ phối đồ</li><li>Form slimfit ôm nhẹ tôn dáng</li><li>Phù hợp mặc hàng ngày</li><li>Thích hợp đi chơi và sinh hoạt thường nhật</li></ul>",
+    "images": [
+      "https://product.hstatic.net/200000690725/product/986d520e-cf7d-4c3c-834f-7c446b9ff2b8_a46e51ed533648ba8f3f077520329f52_master.jpg",
+      "https://product.hstatic.net/200000690725/product/thiet_ke_chua_co_ten__2__fc9cafa3402244849ec02b9ddcd3e84e_master.png"
+    ],
+    "variants": [
+      {
+        "color": "Đen",
+        "size": "S",
+        "size_order": 1,
+        "sku": "NI01-BL-S",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "NI01-BL-M",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "NI01-BL-L",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "NI01-BL-XL",
+        "stock": 5
+      },
+      {
+        "color": "Xám",
+        "size": "S",
+        "size_order": 1,
+        "sku": "NI01-GR-S",
+        "stock": 5
+      },
+      {
+        "color": "Xám",
+        "size": "M",
+        "size_order": 2,
+        "sku": "NI01-GR-M",
+        "stock": 5
+      },
+      {
+        "color": "Xám",
+        "size": "L",
+        "size_order": 3,
+        "sku": "NI01-GR-L",
+        "stock": 5
+      },
+      {
+        "color": "Xám",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "NI01-GR-XL",
+        "stock": 5
+      },
+      {
+        "color": "Xanh navy",
+        "size": "L",
+        "size_order": 3,
+        "sku": "NI01-NV-L",
+        "stock": 5
+      },
+      {
+        "color": "Xanh navy",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "NI01-NV-XL",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "code": "NIS002",
+    "name": "Áo Nỉ Có Mũ TORANO",
+    "category": "ao-quan-ni",
+    "original_price": 650000,
+    "sale_price": 480000,
+    "material": "Nỉ",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Áo nỉ hoodie năng động.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Áo nỉ có mũ TORANO là lựa chọn hoàn hảo cho phong cách năng động và trẻ trung.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Nỉ dày dặn, giữ nhiệt tốt</li><li>Thiết kế có mũ tiện lợi</li><li>Form regular dễ mặc</li><li>Dễ phối với quần jeans, jogger</li><li>Phù hợp đi chơi, dạo phố</li></ul>",
+    "images": [
+      "https://product.hstatic.net/200000690725/product/thiet_ke_chua_co_ten__4__5f0ad70259c1470fbd5e51709ae99bd5_master.png",
+      "https://product.hstatic.net/200000690725/product/fwtw002-7_54039346495_o_e36b1536c78a4c81bdeb22fb0021d0da_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Đỏ đô",
+        "size": "S",
+        "size_order": 1,
+        "sku": "NI02-MA-S",
+        "stock": 5
+      },
+      {
+        "color": "Đỏ đô",
+        "size": "M",
+        "size_order": 2,
+        "sku": "NI02-MA-M",
+        "stock": 5
+      },
+      {
+        "color": "Đỏ đô",
+        "size": "L",
+        "size_order": 3,
+        "sku": "NI02-MA-L",
+        "stock": 5
+      },
+      {
+        "color": "Đỏ đô",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "NI02-MA-XL",
+        "stock": 5
+      },
+      {
+        "color": "Vàng mù tạt",
+        "size": "S",
+        "size_order": 1,
+        "sku": "NI02-MU-S",
+        "stock": 5
+      },
+      {
+        "color": "Vàng mù tạt",
+        "size": "M",
+        "size_order": 2,
+        "sku": "NI02-MU-M",
+        "stock": 5
+      },
+      {
+        "color": "Vàng mù tạt",
+        "size": "L",
+        "size_order": 3,
+        "sku": "NI02-MU-L",
+        "stock": 5
+      },
+      {
+        "color": "Vàng mù tạt",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "NI02-MU-XL",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "code": "NIS003",
+    "name": "Quần Nỉ TORANO Jogger",
+    "category": "ao-quan-ni",
+    "original_price": 520000,
+    "sale_price": 370000,
+    "material": "Nỉ",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Quần nỉ jogger thể thao.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần nỉ jogger TORANO mang đến cảm giác thoải mái cho người mặc.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu nỉ co giãn tốt</li><li>Lưng thun tiện lợi</li><li>Form slimfit gọn gàng</li><li>Phù hợp vận động nhẹ</li><li>Dễ phối đồ thể thao</li></ul>",
+    "images": [
+      "https://product.hstatic.net/200000690725/product/a13b9626-6e32-4e95-ab21-6c4df68fd8ab_d995a01fd625415381eefd68ccee9f7f_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xám đậm",
+        "size": "S",
+        "size_order": 1,
+        "sku": "NI03-DG-S",
+        "stock": 5
+      },
+      {
+        "color": "Xám đậm",
+        "size": "M",
+        "size_order": 2,
+        "sku": "NI03-DG-M",
+        "stock": 5
+      },
+      {
+        "color": "Xám đậm",
+        "size": "L",
+        "size_order": 3,
+        "sku": "NI03-DG-L",
+        "stock": 5
+      },
+      {
+        "color": "Xám đậm",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "NI03-DG-XL",
+        "stock": 5
+      },
+      {
+        "color": "Xám đậm",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "NI03-DG-XXL",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "S",
+        "size_order": 1,
+        "sku": "NI03-BL-S",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "NI03-BL-M",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "NI03-BL-L",
+        "stock": 5
+      },
+      {
+        "color": "Đen",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "NI03-BL-XL",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "code": "NIS004",
+    "name": "Bộ Áo Quần Nỉ TORANO",
+    "category": "ao-quan-ni",
+    "original_price": 990000,
+    "sale_price": 790000,
+    "material": "Nỉ",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Bộ nỉ nam đồng bộ.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Bộ áo quần nỉ TORANO là sản phẩm đồng bộ dành cho phong cách thoải mái.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Nỉ cao cấp, mềm mại</li><li>Thiết kế đồng bộ hiện đại</li><li>Form regular thoải mái</li><li>Dễ mặc trong sinh hoạt hàng ngày</li><li>Phù hợp mặc nhà hoặc đi chơi</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/img_4512_54853934281_o_c4433f24f2cd45aaab31c7afae4c5ab4_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4470_54854238580_o_4a6b20531a6a4b789f455da61a46ed11_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4473_54853934841_o_2c02b037c81545d29aa7c317fc3c82ad_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4510_54853934356_o_1cad9f4407884c08a0ad3a15e1228ec7_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/54850534122_abd94e6bc4_k_e607a89cd01f4f7fb7491f5f5ca87fe5_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xám",
+        "size": "S",
+        "size_order": 1,
+        "sku": "NI04-GR-S",
+        "stock": 3
+      },
+      {
+        "color": "Xám",
+        "size": "M",
+        "size_order": 2,
+        "sku": "NI04-GR-M",
+        "stock": 3
+      },
+      {
+        "color": "Xám",
+        "size": "L",
+        "size_order": 3,
+        "sku": "NI04-GR-L",
+        "stock": 3
+      },
+      {
+        "color": "Xám",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "NI04-GR-XL",
+        "stock": 3
+      },
+      {
+        "color": "Xám",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "NI04-GR-2X",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "S",
+        "size_order": 1,
+        "sku": "NI04-NV-S",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "M",
+        "size_order": 2,
+        "sku": "NI04-NV-M",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "L",
+        "size_order": 3,
+        "sku": "NI04-NV-L",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "NI04-NV-XL",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "NI04-NV-2X",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "code": "PAN001",
+    "name": "Quần Kaki TORANO Slimfit",
+    "category": "quan-dai-kaki",
+    "original_price": 650000,
+    "sale_price": 480000,
+    "material": "Kaki",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki slimfit lịch sự.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki TORANO Slimfit là sản phẩm thời trang cao cấp từ thương hiệu TORANO, được thiết kế dành cho phong cách lịch lãm và hiện đại.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu kaki cao cấp, bền đẹp</li><li>Form slimfit ôm nhẹ tôn dáng</li><li>Thoải mái khi di chuyển</li><li>Dễ phối áo sơ mi, polo</li><li>Phù hợp đi làm và đi chơi</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/k841_cfe84a55c9264b02a371806ecd15c9eb_master.png",
+      "https://cdn.hstatic.net/products/200000690725/img_4720_54749752960_o_3a6a28b5c35849ecacac40d2d56abe97_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4715_54749631614_o_599d2b2a2b0c4227b72068fcc5d3fcc4_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4721_54749752935_o_78aa714f54484037977b29a19d416cf8_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4723_54749621828_o_dd81a2654c9d4619b8ea9974a9175bd5_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Khaki",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA01-KH-S",
+        "stock": 4
+      },
+      {
+        "color": "Khaki",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA01-KH-M",
+        "stock": 4
+      },
+      {
+        "color": "Khaki",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA01-KH-L",
+        "stock": 4
+      },
+      {
+        "color": "Khaki",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA01-KH-XL",
+        "stock": 4
+      },
+      {
+        "color": "Be",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA01-BE-S",
+        "stock": 4
+      },
+      {
+        "color": "Be",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA01-BE-M",
+        "stock": 4
+      },
+      {
+        "color": "Be",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA01-BE-L",
+        "stock": 4
+      },
+      {
+        "color": "Be",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA01-BE-XL",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA01-BL-M",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA01-BL-L",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "code": "PAN002",
+    "name": "Quần Kaki TORANO Regular",
+    "category": "quan-dai-kaki",
+    "original_price": 650000,
+    "sale_price": 480000,
+    "material": "Kaki",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki form đứng dễ mặc.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki TORANO Regular là sản phẩm thời trang cao cấp từ thương hiệu TORANO, mang phong cách lịch sự và dễ mặc.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu kaki mềm, ít nhăn</li><li>Form regular thoải mái</li><li>Thiết kế thanh lịch</li><li>Dễ phối đồ</li><li>Phù hợp nhiều độ tuổi</li></ul>",
+    "images": [
+      "https://product.hstatic.net/200000690725/product/img_6056_54392200133_o_8ae8637c350f4b7ca0ab86c601da32c9_master.jpg",
+      "https://product.hstatic.net/200000690725/product/img_6071_54392199993_o_7a11dbabbb964e029a962e1ab6965bfa_master.jpg",
+      "https://product.hstatic.net/200000690725/product/img_6074_54391092317_o_1114c8523bcc49fe9dfa72e9387d41cc_master.jpg",
+      "https://product.hstatic.net/200000690725/product/img_6075_54392343115_o_64974e7d6c364ac38c69edfe995755b9_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xanh olive",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA02-OL-S",
+        "stock": 5
+      },
+      {
+        "color": "Xanh olive",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA02-OL-M",
+        "stock": 5
+      },
+      {
+        "color": "Xanh olive",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA02-OL-L",
+        "stock": 5
+      },
+      {
+        "color": "Xanh olive",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA02-OL-XL",
+        "stock": 5
+      },
+      {
+        "color": "Xanh olive",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "PA02-OL-2X",
+        "stock": 5
+      },
+      {
+        "color": "Nâu",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA02-BR-S",
+        "stock": 5
+      },
+      {
+        "color": "Nâu",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA02-BR-M",
+        "stock": 5
+      },
+      {
+        "color": "Nâu",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA02-BR-L",
+        "stock": 5
+      },
+      {
+        "color": "Nâu",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA02-BR-XL",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "code": "PAN003",
+    "name": "Quần Kaki TORANO Slimfit Công Sở",
+    "category": "quan-dai-kaki",
+    "original_price": 680000,
+    "sale_price": 520000,
+    "material": "Kaki",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki slimfit dành cho công sở.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki TORANO Slimfit Công Sở là sản phẩm thời trang cao cấp từ thương hiệu TORANO, được thiết kế hướng đến phong cách lịch sự và chuyên nghiệp.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Chất liệu kaki cao cấp, đứng form</li><li>Form slimfit gọn gàng, tôn dáng</li><li>Thoải mái khi vận động</li><li>Dễ phối với áo sơ mi, vest</li><li>Phù hợp môi trường làm việc</li></ul>",
+    "images": [
+      "https://product.hstatic.net/200000690725/product/qu_n_web__1__e3d63a8d74ea4b8790b0aaf1a1413d42_master.png",
+      "https://product.hstatic.net/200000690725/product/gabk021_54469979651_o_5f5c919a207a4c04a05f79e9d8d31aea_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Navy đậm",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA03-DN-S",
+        "stock": 2
+      },
+      {
+        "color": "Navy đậm",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA03-DN-M",
+        "stock": 3
+      },
+      {
+        "color": "Navy đậm",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA03-DN-L",
+        "stock": 3
+      },
+      {
+        "color": "Navy đậm",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA03-DN-XL",
+        "stock": 3
+      },
+      {
+        "color": "Navy đậm",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "PA03-DN-2X",
+        "stock": 4
+      },
+      {
+        "color": "Xám",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA03-GR-S",
+        "stock": 3
+      },
+      {
+        "color": "Xám",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA03-GR-M",
+        "stock": 4
+      },
+      {
+        "color": "Xám",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA03-GR-L",
+        "stock": 4
+      },
+      {
+        "color": "Xám",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA03-GR-XL",
+        "stock": 5
+      },
+      {
+        "color": "Xám",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "PA03-GR-2X",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "code": "PAN004",
+    "name": "Quần Kaki TORANO Regular Hàng Ngày",
+    "category": "quan-dai-kaki",
+    "original_price": 680000,
+    "sale_price": 520000,
+    "material": "Kaki",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki regular mặc hàng ngày.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki TORANO Regular Hàng Ngày mang đến sự thoải mái và tiện dụng cho các hoạt động thường nhật.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Form regular dễ mặc</li><li>Chất liệu kaki bền đẹp</li><li>Thiết kế đơn giản, hiện đại</li><li>Dễ phối với áo thun, polo</li><li>Phù hợp đi làm và đi chơi</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/qu_n_web_3323b0eef32e4276bb9bcf77b2b5d670_master.png",
+      "https://cdn.hstatic.net/products/200000690725/img_2199_54603211656_o_7c8925541242401ab41b03b88066ab81_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_2198_54603399294_o_944d827b0a4c4bcc97ac4e279c08eedb_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_2200_54603399419_o_62507de6432b419dafd8c50e003b2230_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_2201_54603510715_o_ff4fd50d29264fd2bf3efc8709a5ccdb_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Kem",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA04-CR-S",
+        "stock": 4
+      },
+      {
+        "color": "Kem",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA04-CR-M",
+        "stock": 4
+      },
+      {
+        "color": "Kem",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA04-CR-L",
+        "stock": 4
+      },
+      {
+        "color": "Kem",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA04-CR-XL",
+        "stock": 3
+      },
+      {
+        "color": "Xanh dương",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA04-BU-S",
+        "stock": 4
+      },
+      {
+        "color": "Xanh dương",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA04-BU-M",
+        "stock": 4
+      },
+      {
+        "color": "Xanh dương",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA04-BU-L",
+        "stock": 4
+      },
+      {
+        "color": "Xanh dương",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA04-BU-XL",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "code": "PAN005",
+    "name": "Quần Kaki TORANO Classic Fit",
+    "category": "quan-dai-kaki",
+    "original_price": 690000,
+    "sale_price": 540000,
+    "material": "Kaki",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki phong cách cổ điển.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki TORANO Classic Fit là lựa chọn lý tưởng cho những ai yêu thích phong cách cổ điển và lịch lãm.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Thiết kế cổ điển, dễ sử dụng</li><li>Form đứng thoải mái</li><li>Chất vải dày dặn, bền bỉ</li><li>Dễ phối áo sơ mi công sở</li><li>Phù hợp nhiều độ tuổi</li></ul>",
+    "images": [
+      "https://product.hstatic.net/200000690725/product/avt_web_1150_x_1475_px__dd7c97d58213475eaa87994508f77d9b_master.png",
+      "https://product.hstatic.net/200000690725/product/3d2fea94-7895-42ad-a16d-066d9280c0af_6dcf11a2a212492981463918d671a2fe_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Khaki đậm",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA05-DK-S",
+        "stock": 3
+      },
+      {
+        "color": "Khaki đậm",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA05-DK-M",
+        "stock": 3
+      },
+      {
+        "color": "Khaki đậm",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA05-DK-L",
+        "stock": 3
+      },
+      {
+        "color": "Khaki đậm",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA05-DK-XL",
+        "stock": 3
+      },
+      {
+        "color": "Xám than",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA05-CH-S",
+        "stock": 3
+      },
+      {
+        "color": "Xám than",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA05-CH-M",
+        "stock": 3
+      },
+      {
+        "color": "Xám than",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA05-CH-L",
+        "stock": 3
+      },
+      {
+        "color": "Xám than",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA05-CH-XL",
+        "stock": 4
+      },
+      {
+        "color": "Xám than",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "PA05-CH-2X",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "code": "PAN006",
+    "name": "Quần Kaki TORANO Co Giãn",
+    "category": "quan-dai-kaki",
+    "original_price": 720000,
+    "sale_price": 560000,
+    "material": "Kaki co giãn",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki co giãn thoải mái.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki co giãn TORANO mang đến cảm giác thoải mái suốt ngày dài cho người mặc.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Kaki co giãn nhẹ</li><li>Form slimfit hiện đại</li><li>Thoải mái khi vận động</li><li>Dễ phối đồ</li><li>Phù hợp đi làm</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/img_1898-2_54887807083_o_7e1e52a4173943afb313e784a3859012_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_1898-3_54887828449_o_b4d059b5220a49a8b5dc40a643d437b5_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_1898-4_54887828459_o_1e24f37487d94b4d9e4a4797e4cbe5a1_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_1898-5_54886709932_o_0e8219b789b6484aa6d78ce25ca148e2_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xám nhạt",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA06-LG-S",
+        "stock": 4
+      },
+      {
+        "color": "Xám nhạt",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA06-LG-M",
+        "stock": 4
+      },
+      {
+        "color": "Xám nhạt",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA06-LG-L",
+        "stock": 4
+      },
+      {
+        "color": "Xám nhạt",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA06-LG-XL",
+        "stock": 4
+      },
+      {
+        "color": "Xanh navy",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA06-NV-S",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA06-NV-M",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA06-NV-L",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA06-NV-XL",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA06-BL-M",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA06-BL-L",
+        "stock": 4
+      },
+      {
+        "color": "Đen",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA06-BL-XL",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "code": "PAN007",
+    "name": "Quần Kaki TORANO Dáng Suông",
+    "category": "quan-dai-kaki",
+    "original_price": 720000,
+    "sale_price": 560000,
+    "material": "Kaki",
+    "fit_type": "Straight",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki dáng suông cổ điển.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki dáng suông TORANO phù hợp với phong cách cổ điển và truyền thống.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Dáng suông dễ mặc</li><li>Form đứng chuẩn</li><li>Chất vải bền đẹp</li><li>Dễ phối đồ</li><li>Phù hợp nhiều độ tuổi</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/img_1894-4_54887587006_o_bc272ac7b33d46f6b51fde1e643a7d91_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_1894-3_54887807148_o_86613976e9b44e6e8f9bb093412b77c7_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_1894-6_54887586976_o_bc2829c32a4f42c0a71baece39ee2e76_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_1894-5_54887807103_o_56e472337619469aafbfe08001b8be7e_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xanh đậm",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA07-DB-S",
+        "stock": 3
+      },
+      {
+        "color": "Xanh đậm",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA07-DB-M",
+        "stock": 3
+      },
+      {
+        "color": "Xanh đậm",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA07-DB-L",
+        "stock": 3
+      },
+      {
+        "color": "Xanh đậm",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA07-DB-XL",
+        "stock": 2
+      },
+      {
+        "color": "Be",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA07-BE-S",
+        "stock": 3
+      },
+      {
+        "color": "Be",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA07-BE-M",
+        "stock": 3
+      },
+      {
+        "color": "Be",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA07-BE-L",
+        "stock": 3
+      },
+      {
+        "color": "Be",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA07-BE-XL",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "code": "PAN008",
+    "name": "Quần Kaki TORANO Lưng Thun",
+    "category": "quan-dai-kaki",
+    "original_price": 750000,
+    "sale_price": 590000,
+    "material": "Kaki",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki lưng thun tiện lợi.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki lưng thun TORANO mang lại sự thoải mái tối đa khi mặc.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Lưng thun dễ mặc</li><li>Chất kaki mềm mại</li><li>Form thoải mái</li><li>Phù hợp sinh hoạt hàng ngày</li><li>Dễ phối đồ</li></ul>",
+    "images": [
+      "https://product.hstatic.net/200000690725/product/avt_web_1150_x_1475_px__dd7c97d58213475eaa87994508f77d9b_master.png",
+      "https://product.hstatic.net/200000690725/product/3d2fea94-7895-42ad-a16d-066d9280c0af_6dcf11a2a212492981463918d671a2fe_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Nâu",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA08-BR-S",
+        "stock": 2
+      },
+      {
+        "color": "Nâu",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA08-BR-M",
+        "stock": 2
+      },
+      {
+        "color": "Nâu",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA08-BR-L",
+        "stock": 2
+      },
+      {
+        "color": "Nâu",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA08-BR-XL",
+        "stock": 2
+      },
+      {
+        "color": "Xám",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA08-GR-S",
+        "stock": 2
+      },
+      {
+        "color": "Xám",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA08-GR-M",
+        "stock": 2
+      },
+      {
+        "color": "Xám",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA08-GR-L",
+        "stock": 2
+      },
+      {
+        "color": "Xám",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA08-GR-XL",
+        "stock": 2
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA08-BL-M",
+        "stock": 2
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA08-BL-L",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "code": "PAN009",
+    "name": "Quần Kaki TORANO Công Sở",
+    "category": "quan-dai-kaki",
+    "original_price": 780000,
+    "sale_price": 620000,
+    "material": "Kaki",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki công sở cao cấp.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki công sở TORANO mang phong cách lịch lãm, chuyên nghiệp.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Thiết kế công sở chuẩn</li><li>Form slimfit hiện đại</li><li>Chất vải cao cấp</li><li>Dễ phối áo vest</li><li>Phù hợp môi trường làm việc</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/k852_5a45b43449a542caaef7ed015afc787d_master.png",
+      "https://cdn.hstatic.net/products/200000690725/img_4439_54749749295_o_8462f2af5dc544a08b6de103035b17b4_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4474_54748555457_o_92e440c5c25c4aaaaf9ff99a5d69b327_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4479_54749749190_o_8248169ac9e34d168baec8529d1e0a44_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4516_54749749085_o_1a05c773eb884ba7bd668957194c511f_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xanh navy",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA09-NV-S",
+        "stock": 2
+      },
+      {
+        "color": "Xanh navy",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA09-NV-M",
+        "stock": 2
+      },
+      {
+        "color": "Xanh navy",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA09-NV-L",
+        "stock": 2
+      },
+      {
+        "color": "Xanh navy",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA09-NV-XL",
+        "stock": 2
+      },
+      {
+        "color": "Đen",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA09-BL-S",
+        "stock": 2
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA09-BL-M",
+        "stock": 2
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA09-BL-L",
+        "stock": 2
+      },
+      {
+        "color": "Đen",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA09-BL-XL",
+        "stock": 2
+      },
+      {
+        "color": "Đen",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "PA09-BL-2X",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "code": "PAN010",
+    "name": "Quần Kaki TORANO Basic",
+    "category": "quan-dai-kaki",
+    "original_price": 620000,
+    "sale_price": 450000,
+    "material": "Kaki",
+    "fit_type": "Regular",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki basic dễ mặc.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki basic TORANO là lựa chọn kinh tế và tiện dụng cho người dùng.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Thiết kế đơn giản</li><li>Chất liệu bền đẹp</li><li>Dễ phối đồ</li><li>Giá thành hợp lý</li><li>Phù hợp sử dụng hàng ngày</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/k841_cfe84a55c9264b02a371806ecd15c9eb_master.png",
+      "https://cdn.hstatic.net/products/200000690725/img_4682_54748559477_o_d2e2e661595c4dd7bc44615f38e030b4_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4715_54749631614_o_599d2b2a2b0c4227b72068fcc5d3fcc4_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4721_54749752935_o_78aa714f54484037977b29a19d416cf8_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_4720_54749752960_o_3a6a28b5c35849ecacac40d2d56abe97_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xanh lá",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA10-GN-S",
+        "stock": 5
+      },
+      {
+        "color": "Xanh lá",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA10-GN-M",
+        "stock": 5
+      },
+      {
+        "color": "Xanh lá",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA10-GN-L",
+        "stock": 4
+      },
+      {
+        "color": "Xanh lá",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA10-GN-XL",
+        "stock": 4
+      },
+      {
+        "color": "Xanh dương",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA10-BU-S",
+        "stock": 4
+      },
+      {
+        "color": "Xanh dương",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA10-BU-M",
+        "stock": 4
+      },
+      {
+        "color": "Xanh dương",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA10-BU-L",
+        "stock": 4
+      },
+      {
+        "color": "Xanh dương",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA10-BU-XL",
+        "stock": 4
+      },
+      {
+        "color": "Trắng",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA10-WH-S",
+        "stock": 4
+      },
+      {
+        "color": "Trắng",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA10-WH-M",
+        "stock": 4
+      },
+      {
+        "color": "Trắng",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA10-WH-L",
+        "stock": 4
+      },
+      {
+        "color": "Trắng",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA10-WH-XL",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "code": "PAN011",
+    "name": "Quần Kaki TORANO Cao Cấp",
+    "category": "quan-dai-kaki",
+    "original_price": 890000,
+    "sale_price": 720000,
+    "material": "Kaki cao cấp",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki cao cấp TORANO.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki cao cấp TORANO là sản phẩm thời trang cao cấp dành cho nam giới.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Kaki cao cấp, đứng form</li><li>Form slimfit sang trọng</li><li>Đường may tinh tế</li><li>Dễ phối đồ công sở</li><li>Phù hợp khách hàng cao cấp</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/k501_bae176d035524fa7969b12f189631a83_master.png",
+      "https://cdn.hstatic.net/products/200000690725/gabk501-3_54893671444_o_c26dbbb7c0ba43aa88383be0e29ceae7_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gabk501-4_54893422836_o_255f6eb98076408c83bd47a7072af5c6_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gabk501-5_54892539447_o_62a611a8fe444607974857011cfcaf8b_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gabk501-6_54893646038_o_76f80a9f3a6949ee81c1b27f27c9f0e1_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Bạc",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA11-SIL-S",
+        "stock": 2
+      },
+      {
+        "color": "Bạc",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA11-SIL-M",
+        "stock": 3
+      },
+      {
+        "color": "Bạc",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA11-SIL-L",
+        "stock": 3
+      },
+      {
+        "color": "Bạc",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA11-SIL-XL",
+        "stock": 2
+      },
+      {
+        "color": "Bạc",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "PA11-SIL-2X",
+        "stock": 2
+      },
+      {
+        "color": "Vàng kim",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA11-GLD-S",
+        "stock": 3
+      },
+      {
+        "color": "Vàng kim",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA11-GLD-M",
+        "stock": 3
+      },
+      {
+        "color": "Vàng kim",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA11-GLD-L",
+        "stock": 3
+      },
+      {
+        "color": "Vàng kim",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA11-GLD-XL",
+        "stock": 3
+      },
+      {
+        "color": "Vàng kim",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "PA11-GLD-2X",
+        "stock": 2
+      },
+      {
+        "color": "Đen",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA11-BLK-M",
+        "stock": 2
+      },
+      {
+        "color": "Đen",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA11-BLK-L",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "code": "PAN012",
+    "name": "Quần Kaki TORANO Phong Cách Hàn",
+    "category": "quan-dai-kaki",
+    "original_price": 740000,
+    "sale_price": 580000,
+    "material": "Kaki",
+    "fit_type": "Slimfit",
+    "origin": "Việt Nam",
+    "short_description": "Quần kaki phong cách Hàn.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Quần kaki phong cách Hàn TORANO là sản phẩm thời trang cao cấp từ thương hiệu TORANO, hướng đến giới trẻ.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Thiết kế trẻ trung</li><li>Form slimfit hiện đại</li><li>Chất liệu kaki mềm mại</li><li>Dễ phối đồ thời trang</li><li>Phù hợp giới trẻ</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/img_1898-2_54887807083_o_7e1e52a4173943afb313e784a3859012_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_1898-3_54887828449_o_b4d059b5220a49a8b5dc40a643d437b5_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_1898-5_54886709932_o_0e8219b789b6484aa6d78ce25ca148e2_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/img_1898-6_54887876560_o_b61b74a9113744b3a82447b3859cde4e_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Xanh ngọc",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA12-EME-S",
+        "stock": 3
+      },
+      {
+        "color": "Xanh ngọc",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA12-EME-M",
+        "stock": 3
+      },
+      {
+        "color": "Xanh ngọc",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA12-EME-L",
+        "stock": 3
+      },
+      {
+        "color": "Xanh ngọc",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA12-EME-XL",
+        "stock": 3
+      },
+      {
+        "color": "Xanh ngọc",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "PA12-EME-2X",
+        "stock": 3
+      },
+      {
+        "color": "Đỏ ruby",
+        "size": "S",
+        "size_order": 1,
+        "sku": "PA12-RUB-S",
+        "stock": 3
+      },
+      {
+        "color": "Đỏ ruby",
+        "size": "M",
+        "size_order": 2,
+        "sku": "PA12-RUB-M",
+        "stock": 3
+      },
+      {
+        "color": "Đỏ ruby",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA12-RUB-L",
+        "stock": 3
+      },
+      {
+        "color": "Đỏ ruby",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA12-RUB-XL",
+        "stock": 3
+      },
+      {
+        "color": "Đỏ ruby",
+        "size": "XXL",
+        "size_order": 5,
+        "sku": "PA12-RUB-2X",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "L",
+        "size_order": 3,
+        "sku": "PA12-NAV-L",
+        "stock": 3
+      },
+      {
+        "color": "Xanh navy",
+        "size": "XL",
+        "size_order": 4,
+        "sku": "PA12-NAV-XL",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "code": "BLT002",
+    "name": "Thắt Lưng Da Bò TORANO",
+    "category": "that-lung",
+    "original_price": 499000,
+    "sale_price": 359000,
+    "material": "Da bò",
+    "fit_type": "Standard",
+    "origin": "Việt Nam",
+    "short_description": "Thắt lưng da bò cao cấp.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Thắt lưng da bò TORANO là phụ kiện thời trang cao cấp dành cho nam giới.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Da bò thật bền đẹp</li><li>Thiết kế khóa kim chắc chắn</li><li>Kiểu dáng lịch lãm</li><li>Dễ phối đồ công sở</li><li>Phù hợp đi làm, đi tiệc</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/al011_63e4d647752348dfb69f2538e4e13982_master.png",
+      "https://cdn.hstatic.net/products/200000690725/_dsc1876_54909216900_o_70343fdd27a14cecac82758192187d11_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/_dsc1880_54909154664_o_38e9c301f97141d3a10905efded8bf94_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/_dsc1840_1_54909154819_o_c628acdbe2394ef28a0cd650d4afe117_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Đen",
+        "size": "Freesize",
+        "size_order": 0,
+        "sku": "BLT002-BK",
+        "stock": 15
+      },
+      {
+        "color": "Nâu",
+        "size": "Freesize",
+        "size_order": 0,
+        "sku": "BLT002-BR",
+        "stock": 15
+      }
+    ]
+  },
+  {
+    "code": "BLT003",
+    "name": "Thắt Lưng Khóa Tự Động TORANO",
+    "category": "that-lung",
+    "original_price": 459000,
+    "sale_price": 329000,
+    "material": "Da PU",
+    "fit_type": "Standard",
+    "origin": "Việt Nam",
+    "short_description": "Thắt lưng khóa tự động tiện lợi.",
+    "description": "<p><strong>Mô tả chi tiết:</strong></p><p>Thắt lưng khóa tự động TORANO mang phong cách hiện đại và tiện dụng.</p><p><strong>Đặc điểm nổi bật:</strong></p><ul><li>Khóa tự động tiện lợi</li><li>Da PU cao cấp</li><li>Thiết kế hiện đại</li><li>Dễ sử dụng</li><li>Phù hợp sử dụng hàng ngày</li></ul>",
+    "images": [
+      "https://cdn.hstatic.net/products/200000690725/al007_378e77d4f8244c68897fc748d4665b3a_master.png",
+      "https://cdn.hstatic.net/products/200000690725/_dsc1887_54908040832_o_aa605015e3fa4051a629bba70656d568_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/_dsc1888_54909216840_o_8de7291629da4d15a25e0c8582135100_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/gaal007_54909129578_o_395c7d7ab04d45aaa0b9caeb0ea75377_master.jpg",
+      "https://cdn.hstatic.net/products/200000690725/_dsc1836_54908041107_o_30528c2884044898807a4195dde2a23d_master.jpg"
+    ],
+    "variants": [
+      {
+        "color": "Đen",
+        "size": "Freesize",
+        "size_order": 0,
+        "sku": "BLT003-BK",
+        "stock": 18
+      },
+      {
+        "color": "Nâu",
+        "size": "Freesize",
+        "size_order": 0,
+        "sku": "BLT003-BR",
+        "stock": 17
+      }
+    ]
+  }
+]
