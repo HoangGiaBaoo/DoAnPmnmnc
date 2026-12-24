@@ -1,5 +1,9 @@
 <?php
 
+use App\Http\Controllers\AccountController;
+use App\Http\Controllers\Auth\LoginController;
+use App\Http\Controllers\Auth\PasswordResetController;
+use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\NewsletterController;
 use App\Http\Controllers\ProductController;
@@ -17,4 +21,30 @@ Route::controller(ProductController::class)->name('products.')->group(function (
     Route::get('/bo-suu-tap/{collection:slug}', 'collection')->name('collection');
     Route::get('/tim-kiem/goi-y', 'suggest')->name('suggest');
     Route::get('/san-pham/{product:slug}', 'show')->name('show');
+});
+
+// Tài khoản
+Route::middleware('guest')->group(function () {
+    Route::get('/dang-nhap', [LoginController::class, 'create'])->name('login');
+    Route::post('/dang-nhap', [LoginController::class, 'store'])->name('login.store');
+    Route::get('/dang-ky', [RegisterController::class, 'create'])->name('register');
+    Route::post('/dang-ky', [RegisterController::class, 'store'])->middleware('throttle:10,1')->name('register.store');
+
+    Route::controller(PasswordResetController::class)->name('password.')->group(function () {
+        Route::get('/quen-mat-khau', 'request')->name('request');
+        Route::post('/quen-mat-khau', 'email')->middleware('throttle:5,1')->name('email');
+        Route::get('/dat-lai-mat-khau/{token}', 'edit')->name('reset');
+        Route::post('/dat-lai-mat-khau', 'update')->middleware('throttle:5,1')->name('store');
+    });
+});
+
+Route::middleware('auth')->group(function () {
+    Route::post('/dang-xuat', [LoginController::class, 'destroy'])->name('logout');
+
+    Route::controller(AccountController::class)->name('account.')->group(function () {
+        Route::get('/tai-khoan', 'show')->name('show');
+        Route::put('/tai-khoan', 'update')->name('update');
+        Route::get('/tai-khoan/mat-khau', 'password')->name('password');
+        Route::put('/tai-khoan/mat-khau', 'updatePassword')->middleware('throttle:10,1')->name('password.update');
+    });
 });
