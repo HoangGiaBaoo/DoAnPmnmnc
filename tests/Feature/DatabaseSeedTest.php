@@ -14,9 +14,12 @@ class DatabaseSeedTest extends TestCase
 {
     use RefreshDatabase;
 
-    protected string $seeder = DatabaseSeeder::class;
-
-    protected bool $seed = true;
+    protected function setUp(): void
+    {
+        parent::setUp();
+        // Nạp trong giao dịch của từng test, để dữ liệu mẫu không lọt sang test khác.
+        $this->seed(DatabaseSeeder::class);
+    }
 
     public function test_every_seeded_product_can_be_shown_and_bought(): void
     {
