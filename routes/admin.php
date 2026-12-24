@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\OrderController;
 use App\Http\Controllers\Admin\ProductController;
 use App\Http\Controllers\Admin\ReviewController;
+use App\Http\Controllers\Admin\UserController;
 use Illuminate\Support\Facades\Route;
 
 // Tiền tố /admin, tên admin.*, middleware auth + admin: khai báo ở bootstrap/app.php
@@ -28,3 +29,6 @@ Route::controller(ReviewController::class)->prefix('danh-gia')->name('reviews.')
     Route::put('/{review}', 'update')->name('update');
     Route::delete('/{review}', 'destroy')->name('destroy');
 });
+
+Route::resource('nguoi-dung', UserController::class)->only(['index', 'show', 'update'])
+    ->names('users')->parameters(['nguoi-dung' => 'user']);
