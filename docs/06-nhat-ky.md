@@ -3,6 +3,18 @@
 Ngày mới nhất ở trên. Đối chiếu với `git log --format="%an %ad %s" --date=iso`.
 Nhóm dùng chung một laptop nên làm lần lượt; cột *Phụ trách* là tài khoản đã commit phần đó.
 
+## 25/12/2026
+
+| Phụ trách | Việc |
+|---|---|
+| hoanglongchatchoi | Căn giữa trang giỏ hàng trên màn hình rộng |
+
+**Vấn đề gặp phải**
+
+| Triệu chứng | Nguyên nhân | Cách sửa |
+|---|---|---|
+| Khối "Giỏ hàng của bạn đang trống" dạt sang trái, giỏ có hàng thì dàn sát hai mép | Khung giỏ là `display: flex` nên khối con duy nhất co lại; khung thiếu `max-width` và `margin: auto`. Trước đó chỉ xem ở 1366 px nên không thấy | Giới hạn 1200px và căn giữa khung, cho khối trống giãn hết chiều ngang; xem lại mọi trang ở 1707 px |
+
 ## 24/12/2026
 
 | Phụ trách | Việc |
