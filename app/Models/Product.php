@@ -17,6 +17,16 @@ class Product extends Model
     /** @use HasFactory<ProductFactory> */
     use HasFactory, SoftDeletes;
 
+    /** Kiểu sắp xếp cho phép trên URL => [cột, chiều]. */
+    public const SORTS = [
+        'newest' => ['created_at', 'desc'],
+        'oldest' => ['created_at', 'asc'],
+        'price_asc' => ['sale_price', 'asc'],
+        'price_desc' => ['sale_price', 'desc'],
+        'name_asc' => ['name', 'asc'],
+        'name_desc' => ['name', 'desc'],
+    ];
+
     protected $fillable = [
         'category_id', 'brand_id', 'code', 'name', 'slug', 'original_price', 'sale_price',
         'material', 'fit_type', 'origin', 'short_description', 'description', 'is_active',
@@ -75,6 +85,39 @@ class Product extends Model
     public function scopeOnSale(Builder $query): void
     {
         $query->whereColumn('sale_price', '<', 'original_price');
+    }
+
+    public function scopeSearch(Builder $query, string $keyword): void
+    {
+        // Mỗi từ phải có trong tên hoặc mã. % và _ được coi là chữ thường, không phải ký tự đại diện.
+        foreach (preg_split('/\s+/u', $keyword, -1, PREG_SPLIT_NO_EMPTY) as $word) {
+            $like = '%'.addcslashes($word, '%_\\').'%';
+            $query->where(fn (Builder $q) => $q->whereLike('name', $like)->orWhereLike('code', $like));
+        }
+    }
+
+    /**
+     * Lọc theo giá, màu, size và sắp xếp.
+     *
+     * @param  array<string, mixed>  $filters
+     */
+    public function scopeFilter(Builder $query, array $filters): void
+    {
+        $maxPrice = (int) ($filters['max_price'] ?? config('shop.price_filter_max'));
+        if ($maxPrice < config('shop.price_filter_max')) {
+            $query->where('sale_price', '<=', $maxPrice);
+        }
+
+        // Màu và size phải cùng nằm trên một biến thể còn hàng.
+        if (isset($filters['color']) || isset($filters['size'])) {
+            $query->whereHas('variants', fn (Builder $q) => $q
+                ->where('is_active', true)->where('stock', '>', 0)
+                ->when($filters['color'] ?? null, fn (Builder $v, $color) => $v->where('color', $color))
+                ->when($filters['size'] ?? null, fn (Builder $v, $size) => $v->where('size', $size)));
+        }
+
+        [$column, $direction] = self::SORTS[$filters['sort'] ?? 'newest'];
+        $query->orderBy($column, $direction)->orderBy('products.id', $direction);
     }
 
     /** Nạp sẵn những gì một thẻ sản phẩm cần, tránh truy vấn N+1 khi in danh sách. */
