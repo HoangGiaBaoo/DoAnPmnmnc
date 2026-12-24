@@ -30,6 +30,17 @@ enum OrderStatus: string
         };
     }
 
+    /** Biểu tượng Font Awesome. */
+    public function icon(): string
+    {
+        return match ($this) {
+            self::Pending => 'fa-clock',
+            self::Shipping => 'fa-truck',
+            self::Completed => 'fa-check-circle',
+            self::Cancelled => 'fa-times-circle',
+        };
+    }
+
     /**
      * Các trạng thái được chuyển tới. Đơn hoàn thành hoặc đã hủy là kết thúc,
      * không quay lại được (đồ án cũ cho nhảy tùy ý nên tồn kho và doanh thu sai).
