@@ -1,0 +1,97 @@
+# 5. Kiểm thử và bảo mật
+
+Kết quả dưới đây là kết quả chạy thật ngày **24/12/2026** (PHP 8.5.9, Laravel 13.49, MariaDB 10.4.32).
+
+## 5.1 Kiểm thử tự động
+
+`php artisan test` → **76 ca, 76 đạt**. Chạy trên SQLite trong bộ nhớ nên không đụng dữ liệu thật.
+
+| Tệp trong `tests/Feature` | Số ca | Kiểm gì |
+|---|:-:|---|
+| `HomePageTest` | 3 | Trang chủ khi CSDL trống; menu; email nhận tin sai, trùng |
+| `ProductListTest` | 8 | Lọc giá + màu + size, sắp xếp, tìm kiếm, phân trang, sản phẩm ẩn → 404 |
+| `ReviewTest` | 2 | Chỉ người đã nhận hàng đánh giá, một lần, duyệt rồi mới hiện |
+| `AuthTest` | 9 | Mật khẩu băm, trùng email, không tự phong admin, sai 5 lần thì khóa, quên mật khẩu |
+| `AccountTest` | 3 | Sửa hồ sơ, đổi mật khẩu phải đúng mật khẩu cũ |
+| `ChatTest` | 4 | Chỉ thấy hội thoại của mình, tin trống hoặc quá dài bị từ chối |
+| `CartTest` | 6 | Gộp dòng trùng, không vượt tồn, dòng giỏ người khác → 404 |
+| `CheckoutTest` | 9 | Phí ship đúng biên 500.000đ, sửa giá trong form vô hiệu, hết hàng hoàn lại hết, gửi hai lần ra một đơn |
+| `CustomerOrderTest` | 6 | Hủy hoàn kho một lần, bắt buộc lý do, đơn người khác → 404 |
+| `Admin/AdminAccessTest` | 3 | Quét **mọi** route `/admin`: chưa đăng nhập → đăng nhập, khách → 403 |
+| `Admin/CategoryManagementTest` | 3 | Thêm, sửa; không xóa danh mục đang dùng |
+| `Admin/ProductManagementTest` | 6 | Trùng mã, giá sai, link ảnh sai, trùng màu + size, mô tả chứa mã độc, xóa và khôi phục |
+| `Admin/OrderManagementTest` | 4 | Không nhảy cóc trạng thái, giao thất bại hoàn kho, tìm và lọc |
+| `Admin/UserManagementTest` | 4 | Khóa tài khoản có hiệu lực ngay, không tự khóa mình |
+| `Admin/ReportTest` | 4 | Doanh thu chỉ tính đơn hoàn thành, khớp trang tổng quan; tệp Excel mở được |
+| `DatabaseSeedTest` | 2 | Dữ liệu mẫu đúng tổng tiền và lịch sử |
+
+## 5.2 Mua cùng lúc (chạy trên MariaDB thật)
+
+SQLite không khóa dòng như MySQL nên phần này thử riêng bằng nhiều tiến trình chạy song song.
+
+| Tình huống | Kết quả |
+|---|---|
+| Hai biến thể đều tồn 3, sáu khách cùng đặt, một khách bấm đặt hai lần | Đúng 3 đơn, tồn về 0, không âm; các yêu cầu còn lại nhận thông báo hết hàng hoặc giỏ trống |
+| Một đơn bị bấm hủy ba lần cùng lúc | Hủy được một lần, kho cộng lại đúng một lần |
+
+## 5.3 Thử trên trình duyệt (Chrome)
+
+| Bước | Kết quả |
+|---|---|
+| Thêm giỏ khi chưa đăng nhập → đăng ký → quay lại đúng sản phẩm đang xem | Đạt |
+| Chọn màu, size, tăng số lượng → thêm giỏ → giảm số lượng → thanh toán → đặt hàng | Đạt, đơn 520.000đ miễn phí ship |
+| Hủy đơn vừa đặt | Đạt, tổng tồn kho trước và sau đều là 958 |
+| Khách gửi `<img src=x onerror=alert(1)>` qua chat, quản trị viên trả lời | Đạt, hai bên thấy tin của nhau, thẻ chỉ hiện thành chữ |
+| Thống kê 01/07 – 24/12/2026, xuất Excel | Đạt, tệp và CSDL đều ra 149 sản phẩm, 96.238.000đ tiền hàng |
+| Giao diện ở 1366 px và 390 px | Đạt, không có lỗi JavaScript |
+
+## 5.4 Bảo mật (gửi yêu cầu thẳng tới máy chủ)
+
+| Thử | Kết quả |
+|---|---|
+| Chưa đăng nhập vào `/admin` | Chuyển tới `/dang-nhap` |
+| Khách hàng vào `/admin`, `/admin/thong-ke`, `/admin/tin-nhan` | 403 |
+| Khách A mở đơn của khách B | 404 |
+| Gửi form không có mã CSRF | 419 |
+| Đăng xuất bằng GET | 405 |
+| Đăng nhập với `' or '1'='1` | Từ chối |
+| Đăng nhập sai quá 5 lần | Khóa 1 phút |
+| Tìm kiếm `<script>alert(1)</script>` | Hiện thành chữ, không chạy |
+| Tham số lọc sai (`sort=id;drop`, `max=abc`, `page=-5`) | Bỏ qua, trang vẫn chạy (200) |
+| Trang hoặc sản phẩm không tồn tại, `/.env` | 404 |
+
+## 5.5 Xử lý lỗi nhập liệu
+
+| Loại lỗi | Ví dụ | Thông báo |
+|---|---|---|
+| Để trống | Đánh giá không chọn sao | "Vui lòng chọn số sao." |
+| Sai định dạng | Ngày thống kê không hợp lệ | "Ngày không hợp lệ." |
+| Sai logic | Giá bán lớn hơn giá gốc | "Giá bán không được lớn hơn giá gốc." |
+| Trùng mã | Mã sản phẩm, SKU, email đã có | Báo ngay dưới ô nhập, giữ lại dữ liệu đã gõ |
+| Không tìm thấy | URL sai, sản phẩm đã ẩn | Trang 404 tiếng Việt |
+
+## 5.6 Cài thử từ đầu
+
+Clone mới từ GitHub, làm theo [README](../README.md) với một CSDL trống: migrate và seed xong có 28 sản phẩm, 263 biến thể,
+4 người dùng, 60 đơn; trang chủ, danh sách, đăng nhập trả về 200. **Đạt.**
+
+## 5.7 Giới hạn đã biết
+
+- Ảnh sản phẩm nằm ở máy chủ ngoài, mất mạng thì hiện ảnh thay thế.
+- Email đặt lại mật khẩu ghi vào `storage/logs/laravel.log`, chưa gửi thật.
+- Chat hỏi máy chủ 4 giây một lần, không phải thời gian thực.
+
+## 5.8 Kịch bản demo (khoảng 12 phút)
+
+Chuẩn bị: `php artisan migrate:fresh --seed`, mở sẵn hai trình duyệt (một khách, một quản trị viên), có mạng.
+
+| Phút | Người trình bày | Thao tác | Điểm cần nói |
+|---|---|---|---|
+| 0–2 | hoanggiabaoo | Trang chủ, menu, bản điện thoại | Bài toán, vai trò, layout dùng chung |
+| 2–4 | saker205 | Lọc màu + size + giá, tìm "ao khoac", chi tiết sản phẩm | Biến thể, eager loading, phân trang |
+| 4–6 | hachatchoi | Đăng ký để trống ô, đăng ký đúng, vào `/admin` bằng tài khoản khách | Kiểm dữ liệu nhập, băm mật khẩu, 403 |
+| 6–8 | hoanglongchatchoi | Thêm giỏ, đặt hàng, hủy đơn | Giao dịch, khóa dòng, hoàn kho |
+| 8–9 | hoanglongchatchoi | Quản trị giao và hoàn thành một đơn | Máy trạng thái |
+| 9–10 | saker205 | Thêm sản phẩm trùng mã rồi sửa lại; khách đánh giá, quản trị duyệt | Form Request, duyệt nội dung |
+| 10–11 | hachatchoi | Chat hai trình duyệt, khóa một tài khoản | Quyền sở hữu, chống XSS |
+| 11–12 | hoanggiabaoo | Thống kê, xuất Excel, `php artisan test` | Cách tính doanh thu, minh chứng test |
