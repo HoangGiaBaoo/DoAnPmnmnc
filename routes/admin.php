@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\MessageController;
 use App\Http\Controllers\Admin\OrderController;
 use App\Http\Controllers\Admin\ProductController;
+use App\Http\Controllers\Admin\ReportController;
 use App\Http\Controllers\Admin\ReviewController;
 use App\Http\Controllers\Admin\UserController;
 use Illuminate\Support\Facades\Route;
@@ -40,3 +41,6 @@ Route::controller(MessageController::class)->prefix('tin-nhan')->name('messages.
     Route::get('/{customer}/noi-dung', 'messages')->name('messages');
     Route::post('/{customer}', 'store')->name('store');
 });
+
+Route::get('/thong-ke', [ReportController::class, 'index'])->name('reports.index');
+Route::get('/thong-ke/xuat-excel', [ReportController::class, 'export'])->name('reports.export');
