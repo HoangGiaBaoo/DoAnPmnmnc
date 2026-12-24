@@ -58,7 +58,7 @@ class ProductController extends Controller
         );
     }
 
-    public function show(Product $product): View
+    public function show(Request $request, Product $product): View
     {
         abort_unless($product->is_active, 404);
 
@@ -66,6 +66,10 @@ class ProductController extends Controller
 
         return view('products.show', [
             'product' => $product,
+            'reviews' => $product->reviews()->approved()->with('user')->latest()->limit(20)->get(),
+            'reviewCount' => $product->reviews()->approved()->count(),
+            'averageRating' => round((float) $product->reviews()->approved()->avg('rating'), 1),
+            'canReview' => $product->canBeReviewedBy($request->user()),
             'relatedProducts' => Product::active()->forCard()
                 ->where('category_id', $product->category_id)->whereKeyNot($product->id)
                 ->latest()->limit(5)->get(),

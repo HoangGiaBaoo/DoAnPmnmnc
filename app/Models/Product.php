@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Enums\OrderStatus;
 use Database\Factories\ProductFactory;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -138,5 +139,14 @@ class Product extends Model
     public function imageUrl(): string
     {
         return $this->mainImage->url ?? asset('assets/img/no-image.svg');
+    }
+
+    /** Chỉ người đã nhận hàng (đơn Hoàn thành) và chưa đánh giá mới được đánh giá. */
+    public function canBeReviewedBy(?User $user): bool
+    {
+        return $user !== null
+            && $user->orders()->where('status', OrderStatus::Completed)
+                ->whereHas('items', fn (Builder $query) => $query->where('product_id', $this->id))->exists()
+            && ! $this->reviews()->where('user_id', $user->id)->exists();
     }
 }
