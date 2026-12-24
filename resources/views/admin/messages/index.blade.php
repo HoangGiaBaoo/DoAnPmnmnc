@@ -27,6 +27,7 @@
                 <div class="p-3 border-bottom fw-bold">Đang trả lời: <a href="{{ route('admin.users.show', $current) }}">{{ $current->name }}</a></div>
                 <div id="chat-logs" data-chat-url="{{ route('admin.messages.messages', $current) }}" aria-live="polite"></div>
                 <form id="chat-input-box" action="{{ route('admin.messages.store', $current) }}" method="POST">
+                    @csrf
                     <input type="text" name="body" placeholder="Nhập tin nhắn trả lời..." aria-label="Tin nhắn trả lời" maxlength="1000" autocomplete="off" required autofocus>
                     <button type="submit" aria-label="Gửi"><i class="bi bi-send-fill"></i></button>
                 </form>

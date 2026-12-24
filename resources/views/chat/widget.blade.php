@@ -7,6 +7,7 @@
             @auth
                 <div id="chat-logs" data-chat-url="{{ route('chat.index') }}" aria-live="polite"></div>
                 <form id="chat-input-box" action="{{ route('chat.store') }}" method="POST">
+                    @csrf
                     <input type="text" name="body" placeholder="Hỏi về sản phẩm..." aria-label="Tin nhắn" maxlength="1000" autocomplete="off" required>
                     <button type="submit" aria-label="Gửi"><i class="fa-solid fa-paper-plane"></i></button>
                 </form>

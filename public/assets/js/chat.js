@@ -10,14 +10,14 @@
             button.setAttribute('aria-expanded', panel.classList.toggle('active'));
             if (isOpen() && logs) {
                 load();
-                setTimeout(() => document.querySelector('#chat-input-box input').focus(), 300);
+                setTimeout(() => document.querySelector('#chat-input-box [name=body]').focus(), 300);
             }
         });
     }
     if (!logs) return; // khách chưa đăng nhập
 
     const form = document.getElementById('chat-input-box');
-    const input = form.querySelector('input');
+    const input = form.elements.body;
     const token = document.querySelector('meta[name="csrf-token"]').content;
     let lastId = 0;
 
