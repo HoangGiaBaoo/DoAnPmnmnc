@@ -38,5 +38,9 @@ class AppServiceProvider extends ServiceProvider
         View::composer('partials.header', fn ($view) => $view->with(
             'menuCategories', Category::roots()->with('children')->get()
         ));
+
+        View::composer('partials.header-cart', fn ($view) => $view->with(
+            'cartCount', (int) auth()->user()?->cartItems()->sum('quantity')
+        ));
     }
 }

@@ -28,4 +28,15 @@ class CartItem extends Model
     {
         return $this->variant->price() * $this->quantity;
     }
+
+    /** Lý do dòng này chưa đặt hàng được, null nếu ổn. Tồn kho có thể đổi sau khi khách bỏ vào giỏ. */
+    public function problem(): ?string
+    {
+        return match (true) {
+            ! $this->variant->isPurchasable() => 'Sản phẩm đã ngừng bán, vui lòng xóa khỏi giỏ.',
+            $this->variant->stock === 0 => 'Đã hết hàng, vui lòng xóa khỏi giỏ.',
+            $this->quantity > $this->variant->stock => "Chỉ còn {$this->variant->stock} sản phẩm, vui lòng giảm số lượng.",
+            default => null,
+        };
+    }
 }

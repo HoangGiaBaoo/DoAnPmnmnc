@@ -4,8 +4,11 @@ use App\Http\Controllers\AccountController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\PasswordResetController;
 use App\Http\Controllers\Auth\RegisterController;
+use App\Http\Controllers\CartController;
+use App\Http\Controllers\CheckoutController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\NewsletterController;
+use App\Http\Controllers\OrderController;
 use App\Http\Controllers\ProductController;
 use Illuminate\Support\Facades\Route;
 
@@ -46,5 +49,22 @@ Route::middleware('auth')->group(function () {
         Route::put('/tai-khoan', 'update')->name('update');
         Route::get('/tai-khoan/mat-khau', 'password')->name('password');
         Route::put('/tai-khoan/mat-khau', 'updatePassword')->middleware('throttle:10,1')->name('password.update');
+    });
+
+    // Giỏ hàng, thanh toán, đơn hàng
+    Route::controller(CartController::class)->prefix('gio-hang')->name('cart.')->group(function () {
+        Route::get('/', 'index')->name('index');
+        Route::post('/', 'store')->name('store');
+        Route::put('/{itemId}', 'update')->whereNumber('itemId')->name('update');
+        Route::delete('/{itemId}', 'destroy')->whereNumber('itemId')->name('destroy');
+    });
+    Route::get('/thanh-toan', [CheckoutController::class, 'create'])->name('checkout.create');
+    Route::post('/thanh-toan', [CheckoutController::class, 'store'])->name('checkout.store');
+
+    Route::controller(OrderController::class)->prefix('don-hang')->name('orders.')->group(function () {
+        Route::get('/', 'index')->name('index');
+        Route::get('/{code}', 'show')->name('show');
+        Route::get('/{code}/thanh-cong', 'success')->name('success');
+        Route::put('/{code}/huy', 'cancel')->name('cancel');
     });
 });

@@ -20,6 +20,19 @@
         button.addEventListener('click', () => button.parentElement.remove());
     });
 
+    // <form data-confirm="..."> hỏi lại trước khi gửi, <form data-submit-once> chặn bấm gửi hai lần.
+    document.addEventListener('submit', (e) => {
+        const form = e.target;
+        if (form.dataset.confirm && !window.confirm(form.dataset.confirm)) return e.preventDefault();
+        if ('submitOnce' in form.dataset) {
+            form.querySelectorAll('button[type="submit"]').forEach((button) => { button.disabled = true; });
+        }
+    });
+    // Bấm Quay lại, trình duyệt khôi phục trang cũ: mở lại các nút đã khóa.
+    window.addEventListener('pageshow', (e) => {
+        if (e.persisted) document.querySelectorAll('[data-submit-once] button').forEach((b) => { b.disabled = false; });
+    });
+
     // Ảnh sản phẩm là link ngoài: link hỏng thì thay bằng ảnh mặc định.
     document.addEventListener('error', (e) => {
         if (e.target.tagName === 'IMG' && !e.target.dataset.failed) {
