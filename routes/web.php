@@ -5,6 +5,7 @@ use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\PasswordResetController;
 use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\CartController;
+use App\Http\Controllers\ChatController;
 use App\Http\Controllers\CheckoutController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\NewsletterController;
@@ -70,4 +71,7 @@ Route::middleware('auth')->group(function () {
     });
 
     Route::post('/san-pham/{product:slug}/danh-gia', [ReviewController::class, 'store'])->middleware('throttle:10,1')->name('reviews.store');
+
+    Route::get('/tin-nhan', [ChatController::class, 'index'])->name('chat.index');
+    Route::post('/tin-nhan', [ChatController::class, 'store'])->middleware('throttle:20,1')->name('chat.store');
 });

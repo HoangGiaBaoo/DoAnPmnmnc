@@ -104,7 +104,9 @@
         const request = ++lastRequest;
         showMessage('Đang tìm kiếm...');
         try {
-            const response = await fetch(form.dataset.suggestUrl + '?q=' + encodeURIComponent(keyword));
+            const response = await fetch(form.dataset.suggestUrl + '?q=' + encodeURIComponent(keyword), {
+                headers: { 'X-Requested-With': 'XMLHttpRequest' }, // để Laravel không coi đây là "trang vừa xem"
+            });
             if (!response.ok) throw new Error(response.status);
             const data = await response.json();
             if (request !== lastRequest) return; // người dùng đã gõ tiếp, bỏ kết quả cũ

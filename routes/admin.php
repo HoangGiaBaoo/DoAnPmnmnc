@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\MessageController;
 use App\Http\Controllers\Admin\OrderController;
 use App\Http\Controllers\Admin\ProductController;
 use App\Http\Controllers\Admin\ReviewController;
@@ -32,3 +33,10 @@ Route::controller(ReviewController::class)->prefix('danh-gia')->name('reviews.')
 
 Route::resource('nguoi-dung', UserController::class)->only(['index', 'show', 'update'])
     ->names('users')->parameters(['nguoi-dung' => 'user']);
+
+Route::controller(MessageController::class)->prefix('tin-nhan')->name('messages.')->group(function () {
+    Route::get('/', 'index')->name('index');
+    Route::get('/{customer}', 'index')->name('show');
+    Route::get('/{customer}/noi-dung', 'messages')->name('messages');
+    Route::post('/{customer}', 'store')->name('store');
+});
