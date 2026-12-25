@@ -42,6 +42,25 @@ class ProductListTest extends TestCase
             ->assertDontSee('Ao het hang');
     }
 
+    public function test_each_active_filter_has_a_link_that_removes_only_itself(): void
+    {
+        $this->product('Ao dung', 200_000, [['Đen', 'M']]);
+
+        $this->get('/san-pham?max_price=500000&color=Đen&size=M&page=1')->assertOk()
+            ->assertSee('san-pham?max_price=500000&amp;color=%C4%90en" class="active-filter" data-clear="size"', false)
+            ->assertSee('san-pham?color=%C4%90en&amp;size=M" class="active-filter" data-clear="max_price"', false);
+        $this->get('/san-pham')->assertOk()->assertDontSee('class="active-filter"', false);
+    }
+
+    public function test_filter_lists_colors_with_most_products_first(): void
+    {
+        // Áo có hai size cùng màu Be chỉ tính là một sản phẩm.
+        $this->product('Ao mot', 200_000, [['Be', 'M'], ['Be', 'L'], ['Đen', 'M']]);
+        $this->product('Ao hai', 200_000, [['Đen', 'M']]);
+
+        $this->get('/san-pham')->assertSeeInOrder(['value="Đen"', 'value="Be"'], false);
+    }
+
     public function test_sorting_by_price(): void
     {
         $this->product('San pham B', 500_000);

@@ -104,12 +104,14 @@ class ProductController extends Controller
         // Màu và size để chọn lấy từ cả nhóm sản phẩm, không phụ thuộc bộ lọc đang bật.
         $variants = ProductVariant::where('is_active', true)
             ->whereIn('product_id', $scope->clone()->select('products.id'))
-            ->get(['color', 'size', 'size_order']);
+            ->get(['product_id', 'color', 'size', 'size_order']);
 
         return view('products.index', [
             'title' => $title,
             'filters' => $filters,
-            'colors' => $variants->pluck('color')->unique()->sort()->values(),
+            // Màu có nhiều sản phẩm nhất đứng trước, vì bộ lọc chỉ hiện sẵn một số màu đầu.
+            'colors' => $variants->unique(fn ($variant) => $variant->product_id.'|'.$variant->color)
+                ->countBy('color')->sortDesc()->keys(),
             'sizes' => $variants->sortBy('size_order')->pluck('size')->unique()->values(),
             'products' => $scope->filter($filters)->forCard()
                 ->paginate(config('shop.products_per_page'))

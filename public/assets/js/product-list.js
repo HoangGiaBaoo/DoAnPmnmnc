@@ -2,16 +2,18 @@
 (function () {
     const form = document.getElementById('filterForm');
     const container = document.getElementById('productContainer');
-    const range = form.querySelector('.price-range-input');
+    const range = form.querySelector('.price-range');
     const priceDisplay = document.getElementById('priceDisplay');
     const resetButton = document.getElementById('btnResetAll');
+    const panel = document.getElementById('filterPanel');
+    const toggleButton = document.getElementById('btnToggleFilter');
+    const moreColorsButton = document.getElementById('btnMoreColors');
     let lastRequest = 0;
 
     function updateFilterState() {
-        priceDisplay.textContent = Number(range.value).toLocaleString('vi-VN') + 'đ';
-        form.querySelectorAll('input[type="radio"]').forEach((input) => {
-            input.parentElement.classList.toggle('active', input.checked);
-        });
+        const price = Number(range.value);
+        priceDisplay.textContent = price < Number(range.max) ? 'Đến ' + price.toLocaleString('vi-VN') + 'đ' : 'Mọi mức giá';
+        range.style.setProperty('--fill', (price / Number(range.max)) * 100 + '%');
         const isFiltered = form.querySelector('input[type="radio"]:checked') || Number(range.value) < Number(range.max);
         resetButton.hidden = !isFiltered;
     }
@@ -45,6 +47,15 @@
     range.addEventListener('change', applyFilter);
     container.addEventListener('change', (e) => e.target.name === 'sort' && applyFilter());
 
+    /** Bỏ một điều kiện lọc: 'max_price', 'size' hoặc 'color'. */
+    function clearFilter(name) {
+        if (name === 'max_price') {
+            range.value = range.max;
+            return;
+        }
+        form.querySelectorAll(`input[name="${name}"]`).forEach((input) => { input.checked = false; input.dataset.wasChecked = '0'; });
+    }
+
     // Bấm lần nữa vào màu/size đang chọn thì bỏ chọn.
     form.querySelectorAll('input[type="radio"]').forEach((input) => {
         input.addEventListener('click', () => {
@@ -56,12 +67,19 @@
     });
 
     resetButton.addEventListener('click', () => {
-        form.querySelectorAll('input[type="radio"]').forEach((input) => { input.checked = false; input.dataset.wasChecked = '0'; });
-        range.value = range.max;
+        ['max_price', 'size', 'color'].forEach(clearFilter);
         applyFilter();
     });
 
     container.addEventListener('click', (e) => {
+        // Thẻ "Đang lọc": bỏ chọn cả ở khung bên trái, không chỉ đổi danh sách.
+        const chip = e.target.closest('.active-filter');
+        if (chip) {
+            e.preventDefault();
+            clearFilter(chip.dataset.clear);
+            applyFilter();
+            return;
+        }
         const link = e.target.closest('.page-btn');
         if (!link) return;
         e.preventDefault();
@@ -69,6 +87,18 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
+    toggleButton.addEventListener('click', () => {
+        toggleButton.setAttribute('aria-expanded', panel.classList.toggle('open'));
+    });
+
+    moreColorsButton?.addEventListener('click', () => {
+        const showAll = document.getElementById('colorList').classList.toggle('show-all');
+        moreColorsButton.setAttribute('aria-expanded', showAll);
+        moreColorsButton.textContent = showAll ? moreColorsButton.dataset.less : moreColorsButton.dataset.more;
+    });
+
     // Nút Quay lại của trình duyệt: tải lại để bộ lọc bên trái khớp với URL.
     window.addEventListener('popstate', () => window.location.reload());
+
+    updateFilterState();
 })();
