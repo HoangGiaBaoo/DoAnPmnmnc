@@ -19,7 +19,6 @@
             ['admin.categories.index', 'admin.categories.*', 'bi-tags', 'Danh mục', 0],
             ['admin.orders.index', 'admin.orders.*', 'bi-bag-check', 'Đơn hàng', $waiting['orders']],
             ['admin.users.index', 'admin.users.*', 'bi-people', 'Người dùng', 0],
-            ['admin.reviews.index', 'admin.reviews.*', 'bi-star', 'Đánh giá', $waiting['reviews']],
             ['admin.reports.index', 'admin.reports.*', 'bi-bar-chart', 'Thống kê', 0],
             ['admin.messages.index', 'admin.messages.*', 'bi-chat-dots', 'Tin nhắn hỗ trợ', $waiting['messages']],
         ];

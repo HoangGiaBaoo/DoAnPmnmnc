@@ -66,9 +66,9 @@ class ProductController extends Controller
 
         return view('products.show', [
             'product' => $product,
-            'reviews' => $product->reviews()->approved()->with('user')->latest()->limit(20)->get(),
-            'reviewCount' => $product->reviews()->approved()->count(),
-            'averageRating' => round((float) $product->reviews()->approved()->avg('rating'), 1),
+            'reviews' => $product->reviews()->with('user')->latest()->limit(20)->get(),
+            'reviewCount' => $product->reviews()->count(),
+            'averageRating' => round((float) $product->reviews()->avg('rating'), 1),
             'canReview' => $product->canBeReviewedBy($request->user()),
             'relatedProducts' => Product::active()->forCard()
                 ->where('category_id', $product->category_id)->whereKeyNot($product->id)

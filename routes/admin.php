@@ -6,7 +6,6 @@ use App\Http\Controllers\Admin\MessageController;
 use App\Http\Controllers\Admin\OrderController;
 use App\Http\Controllers\Admin\ProductController;
 use App\Http\Controllers\Admin\ReportController;
-use App\Http\Controllers\Admin\ReviewController;
 use App\Http\Controllers\Admin\UserController;
 use Illuminate\Support\Facades\Route;
 
@@ -25,12 +24,6 @@ Route::controller(OrderController::class)->prefix('don-hang')->name('orders.')->
 Route::resource('san-pham', ProductController::class)->except('show')
     ->names('products')->parameters(['san-pham' => 'product']);
 Route::put('/san-pham/{id}/khoi-phuc', [ProductController::class, 'restore'])->whereNumber('id')->name('products.restore');
-
-Route::controller(ReviewController::class)->prefix('danh-gia')->name('reviews.')->group(function () {
-    Route::get('/', 'index')->name('index');
-    Route::put('/{review}', 'update')->name('update');
-    Route::delete('/{review}', 'destroy')->name('destroy');
-});
 
 Route::resource('nguoi-dung', UserController::class)->only(['index', 'show', 'update'])
     ->names('users')->parameters(['nguoi-dung' => 'user']);

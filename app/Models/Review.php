@@ -2,17 +2,16 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Review extends Model
 {
-    protected $fillable = ['product_id', 'user_id', 'rating', 'content', 'is_approved'];
+    protected $fillable = ['product_id', 'user_id', 'rating', 'content'];
 
     protected function casts(): array
     {
-        return ['rating' => 'integer', 'is_approved' => 'boolean'];
+        return ['rating' => 'integer'];
     }
 
     public function product(): BelongsTo
@@ -23,10 +22,5 @@ class Review extends Model
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
-    }
-
-    public function scopeApproved(Builder $query): void
-    {
-        $query->where('is_approved', true);
     }
 }

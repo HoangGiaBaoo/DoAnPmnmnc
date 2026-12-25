@@ -6,7 +6,6 @@ use App\Enums\OrderStatus;
 use App\Models\Category;
 use App\Models\Message;
 use App\Models\Order;
-use App\Models\Review;
 use App\Models\User;
 use Illuminate\Auth\Notifications\ResetPassword;
 use Illuminate\Database\Eloquent\Model;
@@ -50,7 +49,6 @@ class AppServiceProvider extends ServiceProvider
         // Số việc đang chờ, hiện cạnh menu quản trị.
         View::composer('layouts.admin', fn ($view) => $view->with('waiting', [
             'orders' => Order::where('status', OrderStatus::Pending)->count(),
-            'reviews' => Review::where('is_approved', false)->count(),
             'messages' => Message::fromCustomer()->whereNull('read_at')->count(),
         ]));
     }

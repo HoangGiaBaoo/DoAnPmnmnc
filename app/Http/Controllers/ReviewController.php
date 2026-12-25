@@ -25,6 +25,6 @@ class ReviewController extends Controller
 
         $product->reviews()->createOrFirst(['user_id' => $request->user()->id], $data);
 
-        return $back->with('success', 'Cảm ơn bạn! Đánh giá sẽ hiển thị sau khi được duyệt.');
+        return $back->with('success', 'Cảm ơn bạn đã đánh giá sản phẩm!');
     }
 }

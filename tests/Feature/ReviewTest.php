@@ -6,7 +6,6 @@ use App\Enums\OrderStatus;
 use App\Models\Order;
 use App\Models\Product;
 use App\Models\ProductVariant;
-use App\Models\Review;
 use App\Models\User;
 use App\Services\OrderService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -63,21 +62,14 @@ class ReviewTest extends TestCase
         $this->assertDatabaseCount('reviews', 1);
     }
 
-    public function test_review_is_public_only_after_approval_and_is_escaped(): void
+    public function test_review_is_public_immediately_and_is_escaped(): void
     {
         $this->completeOrder();
         $this->actingAs($this->user)->review();
-        $this->get("/san-pham/{$this->product->slug}")->assertDontSee('Vải đẹp')->assertDontSee('Gửi đánh giá');
 
-        $review = Review::sole();
-        $this->put("/admin/danh-gia/$review->id", ['is_approved' => 1])->assertForbidden();
-
-        $this->flushSession();
-        $this->actingAs($this->admin)->get('/admin/danh-gia?status=pending')->assertOk()->assertSee('Chờ duyệt');
-        $this->put("/admin/danh-gia/$review->id", ['is_approved' => 1])->assertSessionHas('success');
-        $this->get("/san-pham/{$this->product->slug}")->assertSee('Vải đẹp &lt;b&gt;lắm&lt;/b&gt;', false)->assertSee('5,0');
-
-        $this->delete("/admin/danh-gia/$review->id");
-        $this->assertDatabaseCount('reviews', 0);
+        // Người khác thấy ngay, không chờ duyệt; thẻ HTML chỉ hiện thành chữ.
+        auth()->logout();
+        $this->get("/san-pham/{$this->product->slug}")
+            ->assertSee('Vải đẹp &lt;b&gt;lắm&lt;/b&gt;', false)->assertSee('5,0');
     }
 }

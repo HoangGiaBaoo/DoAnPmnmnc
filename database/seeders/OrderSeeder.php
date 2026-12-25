@@ -117,7 +117,6 @@ class OrderSeeder extends Seeder
                 'user_id' => $userId,
                 'rating' => $rating,
                 'content' => $content,
-                'is_approved' => $i % 6 !== 5,
             ]);
         }
     }
