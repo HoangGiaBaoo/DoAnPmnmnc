@@ -8,13 +8,14 @@ Nhóm dùng chung một laptop nên làm lần lượt; cột *Phụ trách* ghi
 | Phụ trách | Việc |
 |---|---|
 | Nguyễn Hồng Anh | Căn giữa trang giỏ hàng trên màn hình rộng |
-| Hoàng Gia Bảo | Báo cáo đồ án, tài liệu giải thích mã nguồn, cập nhật bảng phân công |
+| Hoàng Gia Bảo | Báo cáo đồ án, tài liệu giải thích mã nguồn, cập nhật bảng phân công; đưa trang lên máy ảo bằng Docker, kiểm thử và triển khai tự động |
 
 **Vấn đề gặp phải**
 
 | Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
 | Khối "Giỏ hàng của bạn đang trống" dạt sang trái, giỏ có hàng thì dàn sát hai mép | Khung giỏ là `display: flex` nên khối con duy nhất co lại; khung thiếu `max-width` và `margin: auto`. Trước đó chỉ xem ở 1366 px nên không thấy | Giới hạn 1200px và căn giữa khung, cho khối trống giãn hết chiều ngang; xem lại mọi trang ở 1707 px |
+| Mở trang trên máy ảo bằng Chrome bị chặn dù máy chủ trả lời bình thường | Trình duyệt bản mới ưu tiên `https`, trang mới có `http` | Tạm thời bấm Tiếp tục; muốn hết hẳn phải mở cổng 443 và cài chứng chỉ |
 
 ## 24/12/2026
 

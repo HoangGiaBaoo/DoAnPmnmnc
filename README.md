@@ -2,6 +2,8 @@
 
 Học phần: Đồ án Phần mềm nguồn mở nâng cao. Laravel 13, Blade, MySQL/MariaDB.
 
+Bản chạy thật: <http://221.121.0.89> (tài khoản khách như bên dưới; mật khẩu quản trị hỏi nhóm).
+
 **Khách**: xem, lọc, tìm sản phẩm · giỏ hàng · đặt hàng COD · theo dõi, hủy đơn · đánh giá · chat với cửa hàng.
 **Quản trị**: tổng quan · sản phẩm · danh mục · đơn hàng · người dùng · đánh giá · chat · thống kê, xuất Excel.
 
@@ -73,6 +75,7 @@ Trang quản trị: `/admin`. Các tài khoản này chỉ để demo, đưa lê
 4. [Kế hoạch và phân công](docs/04-ke-hoach-phan-cong.md)
 5. [Kiểm thử, bảo mật, kịch bản demo](docs/05-kiem-thu.md)
 6. [Nhật ký làm việc](docs/06-nhat-ky.md)
+7. [Triển khai](docs/07-trien-khai.md)
 
 ## Thành viên
 

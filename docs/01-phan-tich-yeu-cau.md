@@ -107,6 +107,6 @@ stateDiagram-v2
 | 2. Thiết kế hệ thống | [02-thiet-ke-csdl.md](02-thiet-ke-csdl.md), [03-chuc-nang-va-route.md](03-chuc-nang-va-route.md), `database/migrations`, `app/Models` |
 | 3. Xây dựng chức năng | `routes/`, `app/Http`, `resources/views` |
 | 4. Kiểm thử và bảo mật | [05-kiem-thu.md](05-kiem-thu.md), `tests/`, `app/Http/Middleware`, `app/Http/Requests` |
-| 5. Triển khai | [README.md](../README.md), `database/seeders`, `.env.example` |
+| 5. Triển khai | [README.md](../README.md), `database/seeders`, `.env.example`, [07-trien-khai.md](07-trien-khai.md) |
 | 6. Làm việc nhóm | [04-ke-hoach-phan-cong.md](04-ke-hoach-phan-cong.md), [06-nhat-ky.md](06-nhat-ky.md), lịch sử commit |
 | 7. Trình bày và bảo vệ | Kịch bản demo cuối [05-kiem-thu.md](05-kiem-thu.md) |

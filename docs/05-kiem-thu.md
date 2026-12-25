@@ -75,6 +75,15 @@ SQLite không khóa dòng như MySQL nên phần này thử riêng bằng nhiề
 Clone mới từ GitHub, làm theo [README](../README.md) với một CSDL trống: migrate và seed xong có 28 sản phẩm, 263 biến thể,
 4 người dùng, 60 đơn; trang chủ, danh sách, đăng nhập trả về 200. **Đạt.**
 
+Bản đóng gói Docker với MySQL 8 (25/12/2026), cách triển khai ở [docs/07](07-trien-khai.md):
+
+| Nơi thử | Nội dung | Kết quả |
+|---|---|---|
+| Trên laptop | Mọi nhóm trang, phân quyền, đặt một đơn rồi hủy | Đạt, tổng tồn kho trước và sau đều là 958 |
+| Trên laptop | Tạo lại container khi khách đang đăng nhập | Đạt, vẫn còn đăng nhập, dữ liệu còn nguyên |
+| http://221.121.0.89, gọi từ Internet | 61 mục: trang khách, trang quản trị, 403/404/419/405, xuất Excel | Đạt cả 61 |
+| http://221.121.0.89 | Đăng nhập quản trị bằng mật khẩu `Admin@123` ghi trong README | Bị từ chối, đúng ý muốn |
+
 ## 5.7 Giới hạn đã biết
 
 - Ảnh sản phẩm nằm ở máy chủ ngoài, mất mạng thì hiện ảnh thay thế.
