@@ -7,8 +7,8 @@ Nhóm dùng chung một laptop nên làm lần lượt; cột *Phụ trách* ghi
 
 | Phụ trách | Việc |
 |---|---|
-| Trần Đức Văn | Đánh giá hiện ngay sau khi gửi, bỏ trang duyệt đánh giá |
-| Hoàng Gia Bảo | Tách quản trị viên khỏi cửa hàng; trang Ảnh trang chủ: tải lên, thay, sắp thứ tự banner; giữ ảnh tải lên qua các lần triển khai |
+| Trần Đức Văn | Đánh giá hiện ngay sau khi gửi, bỏ trang duyệt đánh giá; làm lại giao diện danh sách sản phẩm và bộ lọc |
+| Hoàng Gia Bảo | Tách quản trị viên khỏi cửa hàng; trang Ảnh trang chủ: tải lên, thay, sắp thứ tự banner; giữ ảnh tải lên qua các lần triển khai; cập nhật báo cáo theo bản mới |
 | Hoàng Văn Long | Đổi, gỡ ảnh danh mục ở trang Ảnh trang chủ |
 
 **Vấn đề gặp phải**

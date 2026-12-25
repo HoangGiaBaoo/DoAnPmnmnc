@@ -4,12 +4,12 @@ Kết quả dưới đây là kết quả chạy thật, kiểm thử tự độ
 
 ## 5.1 Kiểm thử tự động
 
-`php artisan test` → **85 ca, 85 đạt**. Chạy trên SQLite trong bộ nhớ nên không đụng dữ liệu thật.
+`php artisan test` → **87 ca, 87 đạt**. Chạy trên SQLite trong bộ nhớ nên không đụng dữ liệu thật.
 
 | Tệp trong `tests/Feature` | Số ca | Kiểm gì |
 |---|:-:|---|
 | `HomePageTest` | 3 | Trang chủ khi CSDL trống; menu; email nhận tin sai, trùng |
-| `ProductListTest` | 8 | Lọc giá + màu + size, sắp xếp, tìm kiếm, phân trang, sản phẩm ẩn → 404 |
+| `ProductListTest` | 10 | Lọc giá + màu + size, bỏ từng điều kiện, thứ tự màu, sắp xếp, tìm kiếm, phân trang, sản phẩm ẩn → 404 |
 | `ReviewTest` | 2 | Chỉ người đã nhận hàng đánh giá, một lần, hiện ngay, thẻ HTML không chạy |
 | `AuthTest` | 9 | Mật khẩu băm, trùng email, không tự phong admin, sai 5 lần thì khóa, quên mật khẩu |
 | `AccountTest` | 3 | Sửa hồ sơ, đổi mật khẩu phải đúng mật khẩu cũ |

@@ -98,7 +98,7 @@ stateDiagram-v2
 
 - **Trong phạm vi**: các chức năng ở mục 1.2, thanh toán khi nhận hàng (COD).
 - **Ngoài phạm vi**: cổng thanh toán trực tuyến, mã giảm giá, kết nối đơn vị vận chuyển, ứng dụng di động.
-- **Kỹ thuật**: PHP ≥ 8.3, Laravel 13, MySQL 8 hoặc MariaDB 10.4+ (XAMPP), giao diện Blade, không cần npm.
+- **Kỹ thuật**: PHP ≥ 8.4, Laravel 13, MySQL 8 hoặc MariaDB 10.4+ (XAMPP), giao diện Blade, không cần npm.
 - **Ảnh sản phẩm** là đường dẫn ngoài lưu trong CSDL nên cần mạng để hiển thị; link hỏng thì hiện ảnh thay thế.
 
 ## 1.7 Đối chiếu tiêu chí chấm

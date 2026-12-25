@@ -5,11 +5,11 @@ Học phần: Đồ án Phần mềm nguồn mở nâng cao. Laravel 13, Blade, 
 Bản chạy thật: <http://221.121.0.89> (tài khoản khách như bên dưới; mật khẩu quản trị hỏi nhóm).
 
 **Khách**: xem, lọc, tìm sản phẩm · giỏ hàng · đặt hàng COD · theo dõi, hủy đơn · đánh giá · chat với cửa hàng.
-**Quản trị**: tổng quan · sản phẩm · danh mục · đơn hàng · người dùng · đánh giá · chat · thống kê, xuất Excel.
+**Quản trị**: tổng quan · sản phẩm · danh mục · đơn hàng · người dùng · ảnh trang chủ · chat · thống kê, xuất Excel.
 
 ## Cài đặt
 
-Cần có: PHP 8.3 trở lên (bật `pdo_mysql`, `mbstring`, `zip`), Composer, MySQL 8 hoặc MariaDB 10.4 trở lên (XAMPP dùng được). Không cần Node.js.
+Cần có: PHP 8.4 trở lên (bật `pdo_mysql`, `mbstring`, `zip`), Composer, MySQL 8 hoặc MariaDB 10.4 trở lên (XAMPP dùng được). Không cần Node.js.
 
 ```bash
 git clone https://github.com/HoangGiaBaoo/DoAnPmnmnc.git

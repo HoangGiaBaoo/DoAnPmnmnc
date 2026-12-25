@@ -34,7 +34,7 @@ Phần CSDL, kiểm thử và tài liệu:
 | Nguyễn Hồng Anh | `product_variants`, `cart_items`, `orders`, `order_items` | 25 | Chức năng và route |
 | Hoàng Gia Bảo | `users`, `password_reset_tokens`, `newsletter_subscribers`, `order_status_histories`, `banners` | 31 | Phân tích yêu cầu, README |
 | Hoàng Văn Long | `brands`, `categories`, `collections` | 15 | Kiểm thử |
-| Trần Đức Văn | `products`, `product_images`, `collection_product`, `reviews`, `messages` | 14 | Thiết kế cơ sở dữ liệu |
+| Trần Đức Văn | `products`, `product_images`, `collection_product`, `reviews`, `messages` | 16 | Thiết kế cơ sở dữ liệu |
 
 ## 4.2 Thứ tự làm
 
