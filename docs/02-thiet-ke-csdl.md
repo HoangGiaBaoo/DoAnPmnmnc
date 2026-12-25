@@ -1,6 +1,6 @@
 # 2. Thiết kế cơ sở dữ liệu
 
-MySQL/MariaDB, `utf8mb4_unicode_ci`. 16 bảng, tạo bằng 15 migration trong `database/migrations`.
+MySQL/MariaDB, `utf8mb4_unicode_ci`. 17 bảng, tạo bằng 17 migration trong `database/migrations`.
 
 ## 2.1 CSDL cũ sai gì và đã sửa thế nào
 
@@ -163,7 +163,6 @@ erDiagram
         bigint user_id FK
         tinyint rating "1-5"
         varchar content
-        boolean is_approved
     }
     messages {
         bigint id PK
@@ -175,6 +174,11 @@ erDiagram
     newsletter_subscribers {
         bigint id PK
         varchar email UK
+    }
+    banners {
+        bigint id PK
+        varchar image "đường dẫn ảnh"
+        smallint sort_order "nhỏ hiện trước"
     }
 ```
 

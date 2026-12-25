@@ -12,7 +12,7 @@ Nhóm đã có một bản viết bằng Classic ASP + SQL Server nhưng còn nh
 |---|---|
 | Khách vãng lai | Xem, lọc, tìm sản phẩm; đăng ký tài khoản; đăng ký nhận tin |
 | Khách hàng (đã đăng nhập) | Giỏ hàng, đặt hàng, theo dõi và hủy đơn, đánh giá, chat, sửa hồ sơ |
-| Quản trị viên | Quản lý sản phẩm, danh mục, đơn hàng, người dùng, đánh giá, chat; xem thống kê |
+| Quản trị viên | Quản lý sản phẩm, danh mục, ảnh trang chủ, đơn hàng, người dùng, chat; xem thống kê. Không mua hàng |
 
 ```mermaid
 flowchart LR
@@ -31,7 +31,7 @@ flowchart LR
         A2(Quản lý danh mục)
         A3(Xử lý đơn hàng)
         A4(Quản lý người dùng)
-        A5(Duyệt đánh giá)
+        A5(Đổi ảnh banner, ảnh danh mục)
         A6(Thống kê, xuất Excel)
     end
     G --- U1 & U2 & U3
@@ -42,7 +42,7 @@ flowchart LR
 ## 1.3 Dữ liệu cần quản lý
 
 Người dùng · thương hiệu · danh mục hai cấp · bộ sưu tập · sản phẩm, ảnh, biến thể (màu + size + tồn kho) · giỏ hàng ·
-đơn hàng, chi tiết đơn, lịch sử trạng thái · đánh giá · tin nhắn hỗ trợ · email nhận tin.
+đơn hàng, chi tiết đơn, lịch sử trạng thái · đánh giá · tin nhắn hỗ trợ · email nhận tin · ảnh banner.
 Thiết kế chi tiết: [02-thiet-ke-csdl.md](02-thiet-ke-csdl.md).
 
 ## 1.4 Quy trình nghiệp vụ
@@ -87,10 +87,12 @@ stateDiagram-v2
 | QT5 | Khách chỉ hủy được đơn "Chờ xác nhận", phải nêu lý do ít nhất 10 ký tự |
 | QT6 | Hủy đơn thì cộng lại tồn kho, đúng một lần |
 | QT7 | Đơn "Hoàn thành" và "Đã hủy" không đổi trạng thái được nữa |
-| QT8 | Chỉ khách đã nhận hàng được đánh giá, mỗi sản phẩm một lần, duyệt rồi mới hiện |
+| QT8 | Chỉ khách đã nhận hàng được đánh giá, mỗi sản phẩm một lần, hiện ngay sau khi gửi |
 | QT9 | Doanh thu chỉ tính đơn "Hoàn thành", theo ngày hoàn thành |
 | QT10 | Tài khoản bị khóa không đăng nhập được; quản trị viên không tự khóa mình |
 | QT11 | Không xóa danh mục còn sản phẩm hoặc còn danh mục con |
+| QT12 | Quản trị viên không vào cửa hàng, không đặt hàng; mở trang cửa hàng thì về trang quản trị |
+| QT13 | Danh mục có ảnh mới hiện ở trang chủ; trang chủ luôn còn ít nhất một banner |
 
 ## 1.6 Phạm vi và ràng buộc
 

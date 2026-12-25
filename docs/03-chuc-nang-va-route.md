@@ -18,7 +18,7 @@ flowchart LR
     Q --> Q3[Sản phẩm, ảnh, biến thể]
     Q --> Q4[Đơn hàng]
     Q --> Q5[Người dùng]
-    Q --> Q6[Duyệt đánh giá]
+    Q --> Q6[Ảnh trang chủ: banner, danh mục]
     Q --> Q7[Trả lời chat]
     Q --> Q8[Thống kê, xuất Excel]
 ```
@@ -47,7 +47,7 @@ sequenceDiagram
 | Lớp | Thư mục | Việc |
 |---|---|---|
 | Route | `routes/web.php`, `routes/admin.php` | URL nào vào controller nào, cần quyền gì |
-| Middleware | `app/Http/Middleware` | `EnsureUserIsAdmin` chặn khách vào `/admin`; `EnsureUserIsActive` đẩy tài khoản bị khóa ra |
+| Middleware | `app/Http/Middleware` | `EnsureUserIsAdmin` chặn khách vào `/admin`; `EnsureUserIsNotAdmin` đưa quản trị viên ra khỏi cửa hàng; `EnsureUserIsActive` đẩy tài khoản bị khóa ra |
 | Form Request | `app/Http/Requests` | Kiểm dữ liệu nhập, thông báo lỗi tiếng Việt |
 | Controller | `app/Http/Controllers` | Nhận yêu cầu, gọi service hoặc model, trả view |
 | Service | `app/Services` | Nghiệp vụ nhiều bước: `CartService`, `OrderService`, `ProductService`, `ReportService`, `ChatService` |
@@ -60,10 +60,11 @@ Hai lớp: **vai trò** kiểm ở nhóm route, **sở hữu** kiểm trong truy
 
 | Chức năng | Vãng lai | Khách hàng | Quản trị viên |
 |---|:-:|:-:|:-:|
-| Xem, lọc, tìm sản phẩm; đăng ký nhận tin | ✔ | ✔ | ✔ |
-| Giỏ hàng, đặt hàng, xem và hủy đơn | → đăng nhập | ✔ chỉ của mình | ✔ chỉ của mình |
-| Đánh giá | → đăng nhập | ✔ khi đã nhận hàng | ✔ khi đã nhận hàng |
+| Xem, lọc, tìm sản phẩm; đăng ký nhận tin | ✔ | ✔ | → `/admin` |
+| Giỏ hàng, đặt hàng, xem và hủy đơn | → đăng nhập | ✔ chỉ của mình | → `/admin`, gửi form bị 403 |
+| Đánh giá | → đăng nhập | ✔ khi đã nhận hàng, hiện ngay | 403 |
 | Chat với cửa hàng | → đăng nhập | ✔ chỉ của mình | trả lời ở trang quản trị |
+| Đổi mật khẩu, đăng xuất | → đăng nhập | ✔ | ✔ |
 | Toàn bộ `/admin` | → đăng nhập | 403 | ✔ |
 
 Đơn, dòng giỏ của người khác trả về **404** chứ không phải 403, để không lộ là có tồn tại.
@@ -108,7 +109,7 @@ Tất cả có tiền tố `/admin`, tên `admin.*` và middleware `auth` + `adm
 | `/admin/san-pham` | `products.*` | Thêm, sửa, xóa mềm; PUT `/{id}/khoi-phuc` để khôi phục |
 | `/admin/don-hang` | `orders.*` | Tìm, lọc, xem; PUT `/{code}/trang-thai` để đổi trạng thái |
 | `/admin/nguoi-dung` | `users.*` | Tìm, xem lịch sử mua, sửa, đổi vai trò, khóa |
-| `/admin/danh-gia` | `reviews.*` | Duyệt, ẩn, xóa |
+| `/admin/anh-trang-chu` | `images.*` | Tải lên, thay, sắp thứ tự, xóa banner; đổi, gỡ ảnh danh mục |
 | `/admin/tin-nhan` | `messages.*` | Danh sách hội thoại, trả lời |
 | `/admin/thong-ke` | `reports.*` | Thống kê theo ngày; `/xuat-excel` tải tệp `.xlsx` |
 

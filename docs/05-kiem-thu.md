@@ -1,23 +1,24 @@
 # 5. Kiểm thử và bảo mật
 
-Kết quả dưới đây là kết quả chạy thật ngày **24/12/2026** (PHP 8.5.9, Laravel 13.49, MariaDB 10.4.32).
+Kết quả dưới đây là kết quả chạy thật, kiểm thử tự động chạy lại ngày **26/12/2026**, các phần khác ngày **24/12/2026** (PHP 8.5.9, Laravel 13.49, MariaDB 10.4.32).
 
 ## 5.1 Kiểm thử tự động
 
-`php artisan test` → **76 ca, 76 đạt**. Chạy trên SQLite trong bộ nhớ nên không đụng dữ liệu thật.
+`php artisan test` → **85 ca, 85 đạt**. Chạy trên SQLite trong bộ nhớ nên không đụng dữ liệu thật.
 
 | Tệp trong `tests/Feature` | Số ca | Kiểm gì |
 |---|:-:|---|
 | `HomePageTest` | 3 | Trang chủ khi CSDL trống; menu; email nhận tin sai, trùng |
 | `ProductListTest` | 8 | Lọc giá + màu + size, sắp xếp, tìm kiếm, phân trang, sản phẩm ẩn → 404 |
-| `ReviewTest` | 2 | Chỉ người đã nhận hàng đánh giá, một lần, duyệt rồi mới hiện |
+| `ReviewTest` | 2 | Chỉ người đã nhận hàng đánh giá, một lần, hiện ngay, thẻ HTML không chạy |
 | `AuthTest` | 9 | Mật khẩu băm, trùng email, không tự phong admin, sai 5 lần thì khóa, quên mật khẩu |
 | `AccountTest` | 3 | Sửa hồ sơ, đổi mật khẩu phải đúng mật khẩu cũ |
 | `ChatTest` | 4 | Chỉ thấy hội thoại của mình, tin trống hoặc quá dài bị từ chối |
 | `CartTest` | 6 | Gộp dòng trùng, không vượt tồn, dòng giỏ người khác → 404 |
 | `CheckoutTest` | 9 | Phí ship đúng biên 500.000đ, sửa giá trong form vô hiệu, hết hàng hoàn lại hết, gửi hai lần ra một đơn |
 | `CustomerOrderTest` | 6 | Hủy hoàn kho một lần, bắt buộc lý do, đơn người khác → 404 |
-| `Admin/AdminAccessTest` | 3 | Quét **mọi** route `/admin`: chưa đăng nhập → đăng nhập, khách → 403 |
+| `Admin/AdminAccessTest` | 6 | Quét **mọi** route `/admin`: chưa đăng nhập → đăng nhập, khách → 403; quét **mọi** route cửa hàng: quản trị viên không vào, không đặt hàng được |
+| `Admin/HomeImageTest` | 6 | Thêm, thay, xóa banner; đổi, gỡ ảnh danh mục; từ chối tệp PHP, SVG đội lốt ảnh và ảnh quá cỡ |
 | `Admin/CategoryManagementTest` | 3 | Thêm, sửa; không xóa danh mục đang dùng |
 | `Admin/ProductManagementTest` | 6 | Trùng mã, giá sai, link ảnh sai, trùng màu + size, mô tả chứa mã độc, xóa và khôi phục |
 | `Admin/OrderManagementTest` | 4 | Không nhảy cóc trạng thái, giao thất bại hoàn kho, tìm và lọc |
@@ -57,6 +58,8 @@ SQLite không khóa dòng như MySQL nên phần này thử riêng bằng nhiề
 | Đăng nhập với `' or '1'='1` | Từ chối |
 | Đăng nhập sai quá 5 lần | Khóa 1 phút |
 | Tìm kiếm `<script>alert(1)</script>` | Hiện thành chữ, không chạy |
+| Quản trị viên mở trang cửa hàng, gửi form thêm giỏ | Về `/admin`; form bị 403 |
+| Tải tệp `.php` đội lốt ảnh; đặt sẵn tệp PHP trong thư mục ảnh rồi mở | Bị từ chối; máy chủ không chạy mã PHP ở đó |
 | Tham số lọc sai (`sort=id;drop`, `max=abc`, `page=-5`) | Bỏ qua, trang vẫn chạy (200) |
 | Trang hoặc sản phẩm không tồn tại, `/.env` | 404 |
 
@@ -68,6 +71,7 @@ SQLite không khóa dòng như MySQL nên phần này thử riêng bằng nhiề
 | Sai định dạng | Ngày thống kê không hợp lệ | "Ngày không hợp lệ." |
 | Sai logic | Giá bán lớn hơn giá gốc | "Giá bán không được lớn hơn giá gốc." |
 | Trùng mã | Mã sản phẩm, SKU, email đã có | Báo ngay dưới ô nhập, giữ lại dữ liệu đã gõ |
+| Tệp quá lớn | Ảnh 6 MB | "Ảnh vượt quá 5 MB, vui lòng chọn ảnh nhẹ hơn." |
 | Không tìm thấy | URL sai, sản phẩm đã ẩn | Trang 404 tiếng Việt |
 
 ## 5.6 Cài thử từ đầu
@@ -102,5 +106,5 @@ Chuẩn bị: `php artisan migrate:fresh --seed`, mở sẵn hai trình duyệt 
 | 4–6 | Nguyễn Hồng Anh | Thêm giỏ, đặt hai đơn | Tính tiền ở máy chủ, giao dịch, khóa dòng |
 | 6–7 | Hoàng Gia Bảo | Xem và hủy một đơn vừa đặt | Hoàn kho đúng một lần, 404 khi mở đơn người khác |
 | 7–9 | Nguyễn Hồng Anh | Giao và hoàn thành đơn còn lại; thêm sản phẩm trùng mã rồi sửa lại | Luật chuyển trạng thái, Form Request |
-| 9–10 | Trần Đức Văn | Đánh giá và duyệt; chat hai trình duyệt | Duyệt nội dung, chống XSS |
+| 9–10 | Trần Đức Văn | Đánh giá sản phẩm đã nhận; chat hai trình duyệt | Điều kiện được đánh giá, chống XSS |
 | 10–12 | Hoàng Văn Long | Thống kê, xuất Excel, khóa một tài khoản, chạy kiểm thử | Cách tính doanh thu, minh chứng |

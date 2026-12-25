@@ -19,6 +19,7 @@ Trang chạy thật: **http://221.121.0.89** (máy ảo Ubuntu 24.04, 2 vCPU, 6 
 
 Trên máy ảo mọi thứ nằm ở `~/torano`. Mật khẩu CSDL và `APP_KEY` sinh ngẫu nhiên tại chỗ, lưu trong `~/torano/.env`,
 **không có trong repo hay GitHub**.
+Ba ổ dữ liệu giữ lại qua các lần triển khai: `mysql-data` (CSDL), `sessions` (phiên đăng nhập), `uploads` (ảnh tải lên).
 
 ## 7.2 Một lần push đi qua những bước nào
 
@@ -48,10 +49,11 @@ docker compose ps                            # trạng thái
 docker compose logs --tail=50 app            # log trang web
 cat mat-khau-admin.txt                       # mật khẩu admin@torano.test lúc cài đặt
 IMAGE_TAG=<bản cũ> docker compose up -d      # quay về bản cũ, xem các bản: docker images
+docker compose cp app:/var/www/html/storage/app/public ./anh-tai-len   # sao lưu ảnh banner, danh mục
 docker compose exec -T mysql sh -c 'mysqldump -uroot -p"$MYSQL_ROOT_PASSWORD" torano' > torano.sql   # sao lưu
 ```
 
-`docker compose down -v` **xóa sạch CSDL**, không lấy lại được. Dữ liệu mẫu chỉ nạp một lần lúc cài đặt
+`docker compose down -v` **xóa sạch CSDL và ảnh đã tải lên**, không lấy lại được. Dữ liệu mẫu chỉ nạp một lần lúc cài đặt
 (`php artisan db:seed --force`), các lần triển khai sau không đụng tới dữ liệu.
 
 ## 7.5 Giới hạn đã biết

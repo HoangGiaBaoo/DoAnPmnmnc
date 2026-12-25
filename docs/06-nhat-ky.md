@@ -3,6 +3,21 @@
 Ngày mới nhất ở trên, lấy theo `git log --format="%ad %s" --date=iso`.
 Nhóm dùng chung một laptop nên làm lần lượt; cột *Phụ trách* ghi theo bảng phân công ở [docs/04](04-ke-hoach-phan-cong.md), không phải tài khoản commit.
 
+## 26/12/2026
+
+| Phụ trách | Việc |
+|---|---|
+| Trần Đức Văn | Đánh giá hiện ngay sau khi gửi, bỏ trang duyệt đánh giá |
+| Hoàng Gia Bảo | Tách quản trị viên khỏi cửa hàng; trang Ảnh trang chủ: tải lên, thay, sắp thứ tự banner; giữ ảnh tải lên qua các lần triển khai |
+| Hoàng Văn Long | Đổi, gỡ ảnh danh mục ở trang Ảnh trang chủ |
+
+**Vấn đề gặp phải**
+
+| Triệu chứng | Nguyên nhân | Cách sửa |
+|---|---|---|
+| Test "tệp PHP đội lốt ảnh phải bị từ chối" báo đỏ dù web chặn đúng | `UploadedFile::fake()` đoán loại tệp theo tên, không đọc nội dung | Tạo tệp thật trên đĩa trong test |
+| Quản trị viên không đổi được mật khẩu nếu chặn hết trang cửa hàng | Trang đổi mật khẩu nằm chung nhóm trang khách | Đưa ra nhóm dùng chung, làm form riêng trong khung quản trị |
+
 ## 25/12/2026
 
 | Phụ trách | Việc |
