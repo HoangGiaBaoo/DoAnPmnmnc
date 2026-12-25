@@ -39,7 +39,6 @@ class CategoryManagementTest extends TestCase
         $this->post('/admin/danh-muc', ['name' => 'Áo', 'sort_order' => 0])->assertSessionHasErrors(['name' => 'Tên danh mục đã được sử dụng.']);
         $this->post('/admin/danh-muc', ['name' => '', 'sort_order' => 'a'])->assertSessionHasErrors(['name', 'sort_order']);
         $this->post('/admin/danh-muc', ['name' => 'Cấp ba', 'parent_id' => $child->id, 'sort_order' => 0])->assertSessionHasErrors('parent_id');
-        $this->post('/admin/danh-muc', ['name' => 'Ảnh lạ', 'image' => 'javascript:alert(1)', 'sort_order' => 0])->assertSessionHasErrors('image');
         $this->put("/admin/danh-muc/$root->id", ['name' => 'Áo', 'parent_id' => $root->id, 'sort_order' => 0])->assertSessionHasErrors('parent_id');
     }
 

@@ -29,20 +29,13 @@ class CategoryRequest extends FormRequest
                     }
                 },
             ],
-            'image' => ['nullable', 'string', 'max:255', 'regex:#^(https?://|assets/img/)[^\s<>"\']+$#'],
             'sort_order' => ['required', 'integer', 'between:0,999'],
         ];
     }
 
     /** @return array<string, string> */
-    public function messages(): array
-    {
-        return ['image.regex' => 'Ảnh phải là đường dẫn http(s):// hoặc assets/img/...'];
-    }
-
-    /** @return array<string, string> */
     public function attributes(): array
     {
-        return ['name' => 'tên danh mục', 'parent_id' => 'danh mục cha', 'image' => 'ảnh', 'sort_order' => 'thứ tự'];
+        return ['name' => 'tên danh mục', 'parent_id' => 'danh mục cha', 'sort_order' => 'thứ tự'];
     }
 }

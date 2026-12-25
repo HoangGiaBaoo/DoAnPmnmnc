@@ -3,6 +3,7 @@
 namespace Tests\Feature\Admin;
 
 use App\Models\Banner;
+use App\Models\Category;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
@@ -76,6 +77,33 @@ class HomeImageTest extends TestCase
 
         $this->delete("/admin/anh-trang-chu/banner/$banner->id")->assertSessionHas('error');
         $this->assertSame(1, Banner::count());
+    }
+
+    public function test_category_appears_on_home_page_only_while_it_has_an_image(): void
+    {
+        $category = Category::create(['name' => 'Áo Khoác', 'slug' => 'ao-khoac']);
+        $url = "/admin/anh-trang-chu/danh-muc/$category->id";
+
+        $this->put($url)->assertSessionHasErrors(['image' => 'Vui lòng chọn ảnh.']);
+        $this->put($url, ['image' => $this->png()])->assertRedirect('/admin/anh-trang-chu')->assertSessionHas('success');
+        $this->assertStored($image = $category->fresh()->image);
+        $this->get('/admin/anh-trang-chu')->assertOk()->assertSee($image);
+        auth()->logout();
+        $this->get('/')->assertSee($image);
+
+        $this->flushSession();
+        $this->actingAs(User::factory()->admin()->create())->delete($url)->assertSessionHas('success');
+        Storage::disk('public')->assertMissing(substr($image, 8));
+        auth()->logout();
+        $this->get('/')->assertDontSee('category-card');
+    }
+
+    public function test_images_shipped_with_the_code_are_never_deleted(): void
+    {
+        $category = Category::create(['name' => 'Áo Khoác', 'slug' => 'ao-khoac', 'image' => 'assets/img/home_category_1_img.jpg']);
+
+        $this->put("/admin/anh-trang-chu/danh-muc/$category->id", ['image' => $this->png()])->assertSessionHasNoErrors();
+        $this->assertFileExists(public_path('assets/img/home_category_1_img.jpg'));
     }
 
     public function test_only_real_images_within_size_limit_are_accepted(): void

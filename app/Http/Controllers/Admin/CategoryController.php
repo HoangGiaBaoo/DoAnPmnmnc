@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\CategoryRequest;
 use App\Models\Category;
+use App\Support\PublicImage;
 use App\Support\UniqueSlug;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\View\View;
@@ -50,6 +51,7 @@ class CategoryController extends Controller
             return back()->with('error', "Không xóa được \"$category->name\" vì còn sản phẩm (kể cả sản phẩm đã xóa) hoặc danh mục con.");
         }
         $category->delete();
+        PublicImage::delete($category->image);
 
         return back()->with('success', 'Đã xóa danh mục.');
     }

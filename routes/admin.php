@@ -21,6 +21,8 @@ Route::controller(HomeImageController::class)->prefix('anh-trang-chu')->name('im
     Route::post('/banner', 'storeBanner')->name('banners.store');
     Route::put('/banner/{banner}', 'updateBanner')->name('banners.update');
     Route::delete('/banner/{banner}', 'destroyBanner')->name('banners.destroy');
+    Route::put('/danh-muc/{category}', 'updateCategory')->name('categories.update');
+    Route::delete('/danh-muc/{category}', 'destroyCategory')->name('categories.destroy');
 });
 
 Route::controller(OrderController::class)->prefix('don-hang')->name('orders.')->group(function () {

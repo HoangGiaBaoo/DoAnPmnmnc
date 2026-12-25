@@ -23,17 +23,12 @@
             </select>
             @error('parent_id') <div class="invalid-text">{{ $message }}</div> @enderror
         </div>
-        <div class="mb-3">
-            <label class="form-label" for="image">Ảnh ở trang chủ</label>
-            <input type="text" id="image" name="image" class="form-control" value="{{ old('image', $category->image) }}" maxlength="255" placeholder="https://... hoặc assets/img/...">
-            <div class="form-text">Để trống thì danh mục không hiện ở băng chuyền trang chủ.</div>
-            @error('image') <div class="invalid-text">{{ $message }}</div> @enderror
-        </div>
         <div class="mb-4">
             <label class="form-label" for="sort_order">Thứ tự hiển thị</label>
             <input type="number" id="sort_order" name="sort_order" class="form-control" value="{{ old('sort_order', $category->sort_order) }}" min="0" max="999" required>
             @error('sort_order') <div class="invalid-text">{{ $message }}</div> @enderror
         </div>
+        <p class="form-text">Ảnh của danh mục ở trang chủ đổi tại mục <a href="{{ route('admin.images.index') }}">Ảnh trang chủ</a>.</p>
         <div>
             <button type="submit" class="btn btn-danger">Lưu</button>
             <a href="{{ route('admin.categories.index') }}" class="btn btn-secondary">Quay lại</a>

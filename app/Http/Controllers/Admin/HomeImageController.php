@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\HomeImageRequest;
 use App\Models\Banner;
+use App\Models\Category;
 use App\Support\PublicImage;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\View\View;
@@ -16,6 +17,8 @@ class HomeImageController extends Controller
     {
         return view('admin.images.index', [
             'banners' => Banner::ordered()->get(),
+            // Danh mục đang hiện ở trang chủ đứng trước, theo đúng thứ tự hiển thị.
+            'categories' => Category::with('parent')->orderByRaw('image IS NULL')->orderBy('sort_order')->get(),
             'maxKb' => PublicImage::maxKilobytes(),
         ]);
     }
@@ -56,6 +59,25 @@ class HomeImageController extends Controller
         PublicImage::delete($banner->image);
 
         return $this->back('Đã xóa ảnh banner.');
+    }
+
+    public function updateCategory(HomeImageRequest $request, Category $category): RedirectResponse
+    {
+        $oldImage = $category->image;
+        $category->update(['image' => PublicImage::store($request->file('image'), 'categories')]);
+        PublicImage::delete($oldImage);
+
+        return $this->back("Đã đổi ảnh danh mục \"$category->name\".");
+    }
+
+    /** Gỡ ảnh thì danh mục không hiện ở băng chuyền trang chủ nữa, sản phẩm vẫn còn nguyên. */
+    public function destroyCategory(Category $category): RedirectResponse
+    {
+        $oldImage = $category->image;
+        $category->update(['image' => null]);
+        PublicImage::delete($oldImage);
+
+        return $this->back("Đã gỡ ảnh danh mục \"$category->name\" khỏi trang chủ.");
     }
 
     private function back(string $message): RedirectResponse
