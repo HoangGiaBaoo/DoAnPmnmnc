@@ -1,0 +1,18 @@
+# Chỉ đưa vào image những gì trang web cần để chạy; mọi thứ khác (.env, .git, tests, docs...) bị loại.
+*
+!app
+!bootstrap
+!config
+!database
+!deploy/apache.conf
+!deploy/php.ini
+!deploy/entrypoint.sh
+!public
+!resources
+!routes
+!artisan
+!composer.json
+!composer.lock
+# Cache sinh trên máy phát triển có tên gói chỉ dùng khi phát triển, chép sang là lỗi.
+bootstrap/cache/*.php
+database/*.sqlite

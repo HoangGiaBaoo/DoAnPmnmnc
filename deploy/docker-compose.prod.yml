@@ -1,0 +1,83 @@
+# TORANO trên máy ảo: ~/torano/docker-compose.yml (CI chép lên mỗi lần triển khai, sửa trong repo chứ không sửa trên máy ảo).
+# Bí mật nằm trong ~/torano/.env trên máy ảo, không có trong repo: APP_KEY, APP_URL, DB_PASSWORD, MYSQL_ROOT_PASSWORD.
+name: torano
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: 10m, max-file: "3" }
+
+services:
+  mysql:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: torano
+      MYSQL_USER: torano
+      MYSQL_PASSWORD: ${DB_PASSWORD:?thiếu DB_PASSWORD trong .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?thiếu MYSQL_ROOT_PASSWORD trong .env}
+      TZ: Asia/Ho_Chi_Minh
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --default-time-zone=+07:00
+      - --innodb-buffer-pool-size=256M
+      - --performance-schema=OFF
+      - --max-connections=60
+    # Không mở cổng 3306: cổng do Docker mở đi vòng qua tường lửa UFW, mở ra là lộ CSDL lên Internet.
+    volumes:
+      - mysql-data:/var/lib/mysql
+    mem_limit: 768m
+    logging: *logging
+    healthcheck:
+      # Kiểm qua TCP: lúc khởi tạo lần đầu MySQL chỉ nghe socket nội bộ, kiểm qua socket sẽ báo sẵn sàng quá sớm.
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 60s
+
+  app:
+    image: ghcr.io/hoanggiabaoo/doanpmnmnc:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      APP_NAME: TORANO
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_KEY: ${APP_KEY:?thiếu APP_KEY trong .env}
+      APP_URL: ${APP_URL:?thiếu APP_URL trong .env}
+      APP_TIMEZONE: Asia/Ho_Chi_Minh
+      APP_LOCALE: vi
+      DB_CONNECTION: mysql
+      DB_HOST: mysql
+      DB_DATABASE: torano
+      DB_USERNAME: torano
+      DB_PASSWORD: ${DB_PASSWORD:?thiếu DB_PASSWORD trong .env}
+      SESSION_DRIVER: file
+      CACHE_STORE: file
+      QUEUE_CONNECTION: sync
+      LOG_CHANNEL: stderr
+      # Chưa có máy chủ gửi thư: thư đặt lại mật khẩu ghi vào log ở mức debug, xem bằng "docker compose logs app".
+      LOG_LEVEL: debug
+      MAIL_MAILER: log
+      MAIL_FROM_ADDRESS: cskh@torano.test
+      MAIL_FROM_NAME: TORANO
+    volumes:
+      # Giữ phiên đăng nhập qua các lần triển khai.
+      - sessions:/var/www/html/storage/framework/sessions
+    ports:
+      - "${HTTP_PORT:-80}:80"
+    mem_limit: 1g
+    logging: *logging
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://localhost/up"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 60s
+
+volumes:
+  mysql-data:
+  sessions:
