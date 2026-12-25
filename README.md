@@ -1,6 +1,6 @@
 # TORANO — Website bán thời trang nam
 
-Đồ án môn Phát triển phần mềm mã nguồn mở. Laravel 13, Blade, MySQL/MariaDB.
+Học phần: Đồ án Phần mềm nguồn mở nâng cao. Laravel 13, Blade, MySQL/MariaDB.
 
 **Khách**: xem, lọc, tìm sản phẩm · giỏ hàng · đặt hàng COD · theo dõi, hủy đơn · đánh giá · chat với cửa hàng.
 **Quản trị**: tổng quan · sản phẩm · danh mục · đơn hàng · người dùng · đánh giá · chat · thống kê, xuất Excel.
@@ -76,9 +76,11 @@ Trang quản trị: `/admin`. Các tài khoản này chỉ để demo, đưa lê
 
 ## Thành viên
 
-| Tài khoản GitHub | Mảng phụ trách |
-|---|---|
-| HoangGiaBaoo | Giao diện chung, danh mục, thống kê |
-| SAKER205 | Sản phẩm, đánh giá |
-| hachatchoi | Tài khoản, người dùng, chat |
-| hoanglongchatchoi | Giỏ hàng, đặt hàng, đơn hàng |
+| Họ tên | Tài khoản GitHub | Phụ trách |
+|---|---|---|
+| Nguyễn Hồng Anh | hachatchoi | Quản lý sản phẩm, giỏ hàng, đặt hàng, xử lý đơn |
+| Hoàng Gia Bảo | HoangGiaBaoo | Trang chủ, đăng ký/đăng nhập, phân quyền, hồ sơ, đơn hàng của khách |
+| Hoàng Văn Long | hoanglongchatchoi | Khung quản trị, danh mục, thống kê, người dùng |
+| Trần Đức Văn | SAKER205 | Danh sách và chi tiết sản phẩm, đánh giá, chat |
+
+Chi tiết: [Kế hoạch và phân công](docs/04-ke-hoach-phan-cong.md).

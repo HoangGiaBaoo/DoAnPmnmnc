@@ -1,13 +1,14 @@
 # 6. Nhật ký làm việc
 
-Ngày mới nhất ở trên. Đối chiếu với `git log --format="%an %ad %s" --date=iso`.
-Nhóm dùng chung một laptop nên làm lần lượt; cột *Phụ trách* là tài khoản đã commit phần đó.
+Ngày mới nhất ở trên, lấy theo `git log --format="%ad %s" --date=iso`.
+Nhóm dùng chung một laptop nên làm lần lượt; cột *Phụ trách* ghi theo bảng phân công ở [docs/04](04-ke-hoach-phan-cong.md), không phải tài khoản commit.
 
 ## 25/12/2026
 
 | Phụ trách | Việc |
 |---|---|
-| hoanglongchatchoi | Căn giữa trang giỏ hàng trên màn hình rộng |
+| Nguyễn Hồng Anh | Căn giữa trang giỏ hàng trên màn hình rộng |
+| Hoàng Gia Bảo | Báo cáo đồ án, tài liệu giải thích mã nguồn, cập nhật bảng phân công |
 
 **Vấn đề gặp phải**
 
@@ -19,10 +20,10 @@ Nhóm dùng chung một laptop nên làm lần lượt; cột *Phụ trách* là
 
 | Phụ trách | Việc |
 |---|---|
-| hoanggiabaoo | Khung Laravel; bảng thương hiệu, danh mục, bộ sưu tập; layout, trang chủ, nhận tin; layout quản trị, tổng quan, danh mục; thống kê, xuất Excel; README |
-| saker205 | Bảng sản phẩm, biến thể, ảnh, đánh giá; danh sách, lọc, tìm kiếm, chi tiết; quản trị sản phẩm; đánh giá và duyệt đánh giá |
-| hachatchoi | Gộp khách hàng vào `users`, bảng tin nhắn; đăng ký, đăng nhập, quên mật khẩu, hồ sơ; quản trị người dùng; chat; tài liệu chức năng và route |
-| hoanglongchatchoi | Bảng giỏ hàng, đơn hàng, lịch sử trạng thái; giỏ hàng, thanh toán, theo dõi và hủy đơn; quản trị đơn hàng; tài liệu kiểm thử |
+| Hoàng Gia Bảo | Khung Laravel, layout, trang chủ, nhận tin; gộp khách hàng vào `users`; đăng ký, đăng nhập, quên mật khẩu, phân quyền, hồ sơ; theo dõi và hủy đơn; README |
+| Nguyễn Hồng Anh | Bảng biến thể, giỏ hàng, đơn hàng; quản trị sản phẩm; giỏ hàng, thanh toán; quản trị đơn hàng; tài liệu chức năng và route |
+| Hoàng Văn Long | Bảng thương hiệu, danh mục, bộ sưu tập; layout quản trị, tổng quan, danh mục; thống kê, xuất Excel; quản trị người dùng; dữ liệu mẫu; tài liệu kiểm thử |
+| Trần Đức Văn | Bảng sản phẩm, ảnh, đánh giá, tin nhắn; danh sách, lọc, tìm kiếm, chi tiết; đánh giá và duyệt đánh giá; chat; tài liệu thiết kế CSDL |
 
 **Vấn đề gặp phải**
 

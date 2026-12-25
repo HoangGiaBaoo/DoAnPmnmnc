@@ -87,11 +87,11 @@ Chuẩn bị: `php artisan migrate:fresh --seed`, mở sẵn hai trình duyệt 
 
 | Phút | Người trình bày | Thao tác | Điểm cần nói |
 |---|---|---|---|
-| 0–2 | hoanggiabaoo | Trang chủ, menu, bản điện thoại | Bài toán, vai trò, layout dùng chung |
-| 2–4 | saker205 | Lọc màu + size + giá, tìm "ao khoac", chi tiết sản phẩm | Biến thể, eager loading, phân trang |
-| 4–6 | hachatchoi | Đăng ký để trống ô, đăng ký đúng, vào `/admin` bằng tài khoản khách | Kiểm dữ liệu nhập, băm mật khẩu, 403 |
-| 6–8 | hoanglongchatchoi | Thêm giỏ, đặt hàng, hủy đơn | Giao dịch, khóa dòng, hoàn kho |
-| 8–9 | hoanglongchatchoi | Quản trị giao và hoàn thành một đơn | Máy trạng thái |
-| 9–10 | saker205 | Thêm sản phẩm trùng mã rồi sửa lại; khách đánh giá, quản trị duyệt | Form Request, duyệt nội dung |
-| 10–11 | hachatchoi | Chat hai trình duyệt, khóa một tài khoản | Quyền sở hữu, chống XSS |
-| 11–12 | hoanggiabaoo | Thống kê, xuất Excel, `php artisan test` | Cách tính doanh thu, minh chứng test |
+| 0–1 | Hoàng Gia Bảo | Trang chủ, menu, bản điện thoại | Bài toán, vai trò, khung trang dùng chung |
+| 1–3 | Trần Đức Văn | Lọc màu, size, giá; tìm "ao khoac"; chi tiết sản phẩm | Biến thể, nạp sẵn quan hệ, phân trang |
+| 3–4 | Hoàng Gia Bảo | Đăng ký để trống ô, đăng ký đúng, vào `/admin` bằng tài khoản khách | Kiểm dữ liệu nhập, băm mật khẩu, 403 |
+| 4–6 | Nguyễn Hồng Anh | Thêm giỏ, đặt hai đơn | Tính tiền ở máy chủ, giao dịch, khóa dòng |
+| 6–7 | Hoàng Gia Bảo | Xem và hủy một đơn vừa đặt | Hoàn kho đúng một lần, 404 khi mở đơn người khác |
+| 7–9 | Nguyễn Hồng Anh | Giao và hoàn thành đơn còn lại; thêm sản phẩm trùng mã rồi sửa lại | Luật chuyển trạng thái, Form Request |
+| 9–10 | Trần Đức Văn | Đánh giá và duyệt; chat hai trình duyệt | Duyệt nội dung, chống XSS |
+| 10–12 | Hoàng Văn Long | Thống kê, xuất Excel, khóa một tài khoản, chạy kiểm thử | Cách tính doanh thu, minh chứng |
