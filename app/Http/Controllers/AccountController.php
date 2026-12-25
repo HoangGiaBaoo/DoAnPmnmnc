@@ -22,9 +22,10 @@ class AccountController extends Controller
         return redirect()->route('account.show')->with('success', 'Cập nhật thông tin thành công!');
     }
 
-    public function password(): View
+    public function password(Request $request): View
     {
-        return view('account.password');
+        // Quản trị viên không vào được cửa hàng nên dùng form riêng trong khung trang quản trị.
+        return view($request->user()->isAdmin() ? 'admin.password' : 'account.password');
     }
 
     public function updatePassword(Request $request): RedirectResponse

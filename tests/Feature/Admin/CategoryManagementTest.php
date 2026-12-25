@@ -28,7 +28,7 @@ class CategoryManagementTest extends TestCase
 
         $this->put("/admin/danh-muc/$category->id", ['name' => 'Áo Gi-lê', 'parent_id' => '', 'sort_order' => 1])->assertSessionHasNoErrors();
         $this->assertSame(['Áo Gi-lê', 'ao-gile', null], [$category->fresh()->name, $category->fresh()->slug, $category->fresh()->parent_id]);
-        $this->get('/')->assertSee('Áo Gi-lê');
+        $this->get('/admin/danh-muc')->assertSee('Áo Gi-lê');
     }
 
     public function test_invalid_category_is_rejected(): void

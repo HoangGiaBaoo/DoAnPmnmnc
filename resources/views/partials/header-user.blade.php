@@ -9,10 +9,12 @@
             </div>
             <ul class="icon-info">
                 <li class="icon-info-name"><span>{{ auth()->user()->name }}</span></li>
-                @if (auth()->user()->isAdmin() && Route::has('admin.dashboard'))
+                {{-- Quản trị viên chỉ thấy khung này ở trang báo lỗi --}}
+                @if (auth()->user()->isAdmin())
                     <li class="icon-info-item"><a href="{{ route('admin.dashboard') }}">Trang quản trị</a></li>
+                @else
+                    <li class="icon-info-item"><a href="{{ route('account.show') }}">Tài khoản của tôi</a></li>
                 @endif
-                <li class="icon-info-item"><a href="{{ route('account.show') }}">Tài khoản của tôi</a></li>
                 <li class="icon-info-item">
                     <form action="{{ route('logout') }}" method="POST">
                         @csrf

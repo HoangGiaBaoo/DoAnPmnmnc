@@ -16,7 +16,6 @@ class ChatController extends Controller
 
     public function store(Request $request, ChatService $chat): JsonResponse
     {
-        abort_if($request->user()->isAdmin(), 403);
         $data = $request->validate(['body' => ['required', 'string', 'max:1000']], attributes: ['body' => 'nội dung']);
 
         return response()->json($chat->send($request->user(), $request->user(), $data['body']), 201);

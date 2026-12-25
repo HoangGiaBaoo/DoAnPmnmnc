@@ -50,6 +50,8 @@ class ProductManagementTest extends TestCase
         $this->assertSame(['SP-001-DEN-M', 'RIENG-1'], $product->variants()->reorder('id')->pluck('sku')->all());
         $this->assertSame('<p>Mềm</p>', $product->description);
         $this->assertSame(1, $product->collections()->count());
+
+        auth()->logout();   // xem như khách, quản trị viên không vào được cửa hàng
         $this->get('/san-pham/ao-gile-len')->assertOk()->assertSee('400.000đ');
     }
 
@@ -111,6 +113,7 @@ class ProductManagementTest extends TestCase
         $this->get('/admin/san-pham?status=deleted')->assertOk()->assertSee($product->name);
 
         $this->put("/admin/san-pham/$product->id/khoi-phuc")->assertSessionHas('success');
+        auth()->logout();
         $this->get("/san-pham/$product->slug")->assertOk();
     }
 

@@ -16,7 +16,7 @@
                         @foreach ([$root, ...$root->children] as $category)
                             <tr>
                                 <td @class(['fw-bold' => $loop->first, 'ps-5' => ! $loop->first])>{{ $category->name }}</td>
-                                <td><a href="{{ route('products.category', $category) }}" target="_blank" rel="noopener">/danh-muc/{{ $category->slug }}</a></td>
+                                <td class="text-muted">/danh-muc/{{ $category->slug }}</td>
                                 <td class="text-center">{{ $category->sort_order }}</td>
                                 <td class="text-center">{{ $category->products_count }}</td>
                                 <td class="text-center text-nowrap">

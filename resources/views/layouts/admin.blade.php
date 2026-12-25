@@ -35,7 +35,6 @@
                 </a>
             @endif
         @endforeach
-        <a href="{{ route('home') }}"><i class="bi bi-shop me-2"></i>Xem cửa hàng</a>
         <form action="{{ route('logout') }}" method="POST">
             @csrf
             <button type="submit"><i class="bi bi-box-arrow-right me-2"></i>Đăng xuất</button>
@@ -48,6 +47,7 @@
             <h1 class="h4 mb-0 me-auto">@yield('title')</h1>
             @yield('actions')
             <span class="d-none d-md-inline ms-3">Xin chào, <strong>{{ auth()->user()->name }}</strong></span>
+            <a href="{{ route('account.password') }}" class="btn btn-sm btn-outline-secondary ms-2" title="Đổi mật khẩu" aria-label="Đổi mật khẩu"><i class="bi bi-key"></i></a>
         </div>
 
         @foreach (['success' => 'success', 'error' => 'danger'] as $type => $color)
