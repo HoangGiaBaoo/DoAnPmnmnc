@@ -17,6 +17,7 @@
             ['admin.dashboard', 'admin.dashboard', 'bi-speedometer2', 'Dashboard', 0],
             ['admin.products.index', 'admin.products.*', 'bi-box-seam', 'Sản phẩm', 0],
             ['admin.categories.index', 'admin.categories.*', 'bi-tags', 'Danh mục', 0],
+            ['admin.images.index', 'admin.images.*', 'bi-images', 'Ảnh trang chủ', 0],
             ['admin.orders.index', 'admin.orders.*', 'bi-bag-check', 'Đơn hàng', $waiting['orders']],
             ['admin.users.index', 'admin.users.*', 'bi-people', 'Người dùng', 0],
             ['admin.reports.index', 'admin.reports.*', 'bi-bar-chart', 'Thống kê', 0],

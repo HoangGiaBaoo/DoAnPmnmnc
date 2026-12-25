@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\HomeImageController;
 use App\Http\Controllers\Admin\MessageController;
 use App\Http\Controllers\Admin\OrderController;
 use App\Http\Controllers\Admin\ProductController;
@@ -14,6 +15,13 @@ Route::get('/', [DashboardController::class, 'index'])->name('dashboard');
 
 Route::resource('danh-muc', CategoryController::class)->except('show')
     ->names('categories')->parameters(['danh-muc' => 'category']);
+
+Route::controller(HomeImageController::class)->prefix('anh-trang-chu')->name('images.')->group(function () {
+    Route::get('/', 'index')->name('index');
+    Route::post('/banner', 'storeBanner')->name('banners.store');
+    Route::put('/banner/{banner}', 'updateBanner')->name('banners.update');
+    Route::delete('/banner/{banner}', 'destroyBanner')->name('banners.destroy');
+});
 
 Route::controller(OrderController::class)->prefix('don-hang')->name('orders.')->group(function () {
     Route::get('/', 'index')->name('index');

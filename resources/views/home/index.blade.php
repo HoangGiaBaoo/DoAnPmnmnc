@@ -3,16 +3,16 @@
 @section('content')
     <div class="banner-slider">
         <div class="slides">
-            @for ($i = 1; $i <= 4; $i++)
-                <img src="{{ asset("assets/img/slide_{$i}_img.jpg") }}" class="slide" alt="Bộ sưu tập {{ config('shop.name') }} {{ $i }}">
-            @endfor
+            @foreach ($banners as $banner)
+                <img src="{{ asset($banner->image) }}" class="slide" alt="Bộ sưu tập {{ config('shop.name') }} {{ $loop->iteration }}">
+            @endforeach
         </div>
         <button type="button" class="arrow left" id="prevBtn" aria-label="Ảnh trước">&#10094;</button>
         <button type="button" class="arrow right" id="nextBtn" aria-label="Ảnh sau">&#10095;</button>
         <div class="dots">
-            @for ($i = 1; $i <= 4; $i++)
-                <span @class(['dot', 'active' => $i === 1])></span>
-            @endfor
+            @foreach ($banners as $banner)
+                <span @class(['dot', 'active' => $loop->first])></span>
+            @endforeach
         </div>
     </div>
 

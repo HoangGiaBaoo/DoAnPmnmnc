@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Banner;
 use App\Models\Category;
 use App\Models\Collection;
 use App\Models\Product;
@@ -12,6 +13,7 @@ class HomeController extends Controller
     public function index(): View
     {
         return view('home.index', [
+            'banners' => Banner::ordered()->get(),
             'categories' => Category::whereNotNull('image')->orderBy('sort_order')->get(),
             // Giảm sâu nhất đứng trước.
             'saleProducts' => Product::active()->onSale()->forCard()

@@ -19,4 +19,6 @@ return [
     'new_products_limit' => 12,
     'max_quantity_per_item' => 99,
     'low_stock_threshold' => 5,
+    // Dung lượng tối đa của ảnh tải lên ở trang quản trị (KB).
+    'max_image_kb' => 5 * 1024,
 ];
