@@ -31,8 +31,9 @@ COPY --from=vendor /app/vendor vendor
 
 # Mã nguồn thuộc root nên trang web không tự sửa được code; chỉ hai thư mục này cho phép ghi.
 RUN rm -rf deploy \
-    && mkdir -p storage/app storage/logs storage/framework/cache/data storage/framework/sessions storage/framework/views \
+    && mkdir -p storage/app/public storage/logs storage/framework/cache/data storage/framework/sessions storage/framework/views \
     && chown -R www-data:www-data storage bootstrap/cache \
+    && ln -s ../storage/app/public public/storage \
     && chmod +x /usr/local/bin/torano-entrypoint
 
 EXPOSE 80

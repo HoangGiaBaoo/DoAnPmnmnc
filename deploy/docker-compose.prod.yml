@@ -67,6 +67,8 @@ services:
     volumes:
       # Giữ phiên đăng nhập qua các lần triển khai.
       - sessions:/var/www/html/storage/framework/sessions
+      # Ảnh banner, ảnh danh mục do quản trị viên tải lên. Không có dòng này thì mỗi lần triển khai là mất ảnh.
+      - uploads:/var/www/html/storage/app/public
     ports:
       - "${HTTP_PORT:-80}:80"
     mem_limit: 1g
@@ -81,3 +83,4 @@ services:
 volumes:
   mysql-data:
   sessions:
+  uploads:

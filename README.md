@@ -33,6 +33,7 @@ MySQL có mật khẩu hoặc khác cổng thì sửa `DB_*` trong `.env`. Sau �
 
 ```bash
 php artisan migrate --seed
+php artisan storage:link
 php artisan serve
 ```
 
@@ -64,6 +65,7 @@ Trang quản trị: `/admin`. Các tài khoản này chỉ để demo, đưa lê
 | `Connection refused` | Chưa bật MySQL, hoặc sai `DB_PORT` |
 | `Unknown database 'torano'` | Chưa tạo CSDL ở bước trên |
 | `No application encryption key` | Chạy `php artisan key:generate` |
+| Ảnh banner, danh mục vừa tải lên không hiện | Chưa chạy `php artisan storage:link` |
 | Không thấy ảnh sản phẩm | Ảnh lấy từ máy chủ ngoài, cần có mạng |
 | Không nhận được email đặt lại mật khẩu | Môi trường thử ghi email vào `storage/logs/laravel.log`, mở tệp đó lấy đường dẫn |
 

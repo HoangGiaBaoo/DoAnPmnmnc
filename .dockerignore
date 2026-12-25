@@ -15,4 +15,6 @@
 !composer.lock
 # Cache sinh trên máy phát triển có tên gói chỉ dùng khi phát triển, chép sang là lỗi.
 bootstrap/cache/*.php
+# Liên kết tới ảnh tải lên trên máy phát triển; trong image có liên kết riêng.
+public/storage
 database/*.sqlite
